@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+Disallow: https://admin.chooseataxi.in/
+Disallow: /auth/facebook
+Disallow: /auth/google
+
+Sitemap: https://chooseataxi.in/sitemap.xml

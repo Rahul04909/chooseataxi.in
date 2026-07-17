@@ -1,0 +1,195 @@
+composer dump-autoload
+
+composer require league/flysystem-aws-s3-v3 -W
+
+rm -R public/storage
+
+php artisan storage:link
+
+php artisan vendor:publish
+
+php artisan sitemap:generate
+
+php artisan make:model Driver -mcr
+
+php artisan make:import CategoryImport --model=Category
+
+php artisan make:export CategoryExport --model=Category
+
+php artisan make:migration create_local_cities_table --create=local_cities
+
+php artisan make:migration add_type_to_products_table --table=products
+php artisan make:migration add_api_columns_to_product_route_fares_table --table=product_route_fares
+
+User: kcpaperb_jivaasha23
+Database: kcpaperb_jivaasha.com_23
+0kPj5u3*Hgp0
+
+
+User: kcpaperb_websget23
+Database: kcpaperb_websget.com_23
+~]_#b{Rc~jG0
+
+
+User: kcpaperb_gomtrip23
+Database: kcpaperb_gomtrip.com_23
+@7n)5ocS];]G
+
+
+6@TLBT$lg}Uf
+
+
+aws s3 sync s3://bazartaxi-static/ s3://bazartaxi.com/ --acl bucket-owner-full-control
+
+aws s3 cp s3://bazartaxi-static/10003/1679855105.jpg s3://bazartaxi.com/ --acl bucket-owner-full-control
+
+aws s3 cp s3://bazartaxi-static/10003/1679855105.jpg s3://bazartaxi.com/ --acl bucket-owner-full-control
+
+aws s3api put-object-acl --bucket bazartaxi.com --key 1679855105.jpg --acl public-read
+====================
+Cart bundle
+Email templates
+Invoice
+SMS integration
+Shipping integration
+Payment gateway integration
+Deal timer
+Stock manage *
+Product Upload all sheet *
+
+Admin
+Products
+STock, mrp, price, collections in tab, out of stock show on top 
+
+Products for this bundle
+    5 Products - Total Mrp | Total Selling Price | Bundle Price
+
+
+Listing 
+Products
+Bundle Products
+
+Collections
+Bundle Collections
+==========================
+vimanu
+diaporalaw
+charbhuja
+===================
+order detail - repeat in bundle
+Bundle edit - amount  -on cart 
+stock
+08-10 bundle edit preview issue
+gst
+
+=============
+
+
+Payment status || Profit || loss
+
+Pending orders || Pending Amount 
+
+Record Payment
+Total due: 10000
+Payment recieved: 5000
+Mode of Payment - Net Banking | cheque | CAsh | UPI | Cedit / Debit Card
+ref no
+
+
+Credit limit = 50000
+
+AKIA47CRUXM3EUPPFIQM
+
+APfcGChDgm8QlkFqlMMOJ7faKaPsQbKuFnhC6C/a
+=============================
+sudo apt update
+sudo apt install redis-server -y
+
+sudo systemctl enable redis-server
+sudo systemctl start redis-server
+sudo systemctl status redis-server
+
+==================================
+sudo apt update
+sudo apt install supervisor -y
+
+sudo systemctl enable supervisor
+sudo systemctl start supervisor
+sudo systemctl status supervisor
+
+==================================
+php artisan queue:monitor default,emails,high,notifications
+
+sudo nano /etc/supervisor/conf.d/laravel-queues.conf
+
+[program:laravel-default]
+process_name=%(program_name)s_%(process_num)02d
+command=php /var/www/chooseataxi.in/artisan queue:work redis --queue=default --sleep=3 --tries=3 --timeout=90
+autostart=true
+autorestart=true
+user=www-data
+numprocs=1
+redirect_stderr=true
+stdout_logfile=/var/www/chooseataxi.in/storage/logs/queue-default.log
+
+[program:laravel-emails]
+process_name=%(program_name)s_%(process_num)02d
+command=php /var/www/chooseataxi.in/artisan queue:work redis --queue=emails --sleep=3 --tries=3 --timeout=90
+autostart=true
+autorestart=true
+user=www-data
+numprocs=1
+redirect_stderr=true
+stdout_logfile=/var/www/chooseataxi.in/storage/logs/queue-emails.log
+
+[program:laravel-notifications]
+process_name=%(program_name)s_%(process_num)02d
+command=php /var/www/chooseataxi.in/artisan queue:work redis --queue=notifications --sleep=3 --tries=3 --timeout=90
+autostart=true
+autorestart=true
+user=www-data
+numprocs=1
+redirect_stderr=true
+stdout_logfile=/var/www/chooseataxi.in/storage/logs/queue-notifications.log
+
+[program:laravel-high]
+process_name=%(program_name)s_%(process_num)02d
+command=php /var/www/chooseataxi.in/artisan queue:work redis --queue=high --sleep=1 --tries=3 --timeout=60
+autostart=true
+autorestart=true
+user=www-data
+numprocs=1
+redirect_stderr=true
+stdout_logfile=/var/www/chooseataxi.in/storage/logs/queue-high.log
+
+
+sudo supervisorctl reread
+sudo supervisorctl update
+sudo supervisorctl start all
+
+===============================
+
+tail -f /var/www/chooseataxi.in/storage/logs/laravel.log
+
+
+tail -f /var/www/chooseataxi.in/storage/logs/worker.log
+
+===================
+
+
+sudo supervisorctl reread
+sudo supervisorctl update
+sudo supervisorctl restart laravel-notifications:*
+
+aws msql - rdqpNftytPK#$5@trMOs2MC20ri
+
+
+
+
+
+
+
+
+
+
+

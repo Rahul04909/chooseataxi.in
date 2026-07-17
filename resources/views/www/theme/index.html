@@ -1,0 +1,1905 @@
+<!DOCTYPE html>
+<html class="no-js" lang="en">
+    <!-- Mirrored from chooseataxi.in/ by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 20 Dec 2023 05:58:41 GMT -->
+    <!-- Added by HTTrack --><meta
+        http-equiv="content-type"
+        content="text/html;charset=UTF-8"
+    /><!-- /Added by HTTrack -->
+    <head>
+        <title>Choose A Taxi</title>
+        <meta
+            name="viewport"
+            content="width=device-width,initial-scale=1,shrink-to-fit=no"
+        />
+        <meta name="theme-color" content="#ffffff" />
+        <link rel="preconnect" href="https://fonts.googleapis.com/" />
+        <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Radio+Canada:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&amp;display=swap"
+            rel="stylesheet"
+        />
+        <link rel="stylesheet" href="{{ asset('www') }}/css/app.min.css" />
+        <link rel="stylesheet" href="{{ asset('www') }}/css/fontawesome.min.css" />
+        <link rel="stylesheet" href="{{ asset('www') }}/css/jquery-ui.css" />
+        <link rel="stylesheet" href="{{ asset('www') }}/css/jquery.timepicker.min.css" />
+        <link rel="stylesheet" href="{{ asset('www') }}/css/style.css" />
+        <link
+            rel="icon"
+            href="{{ asset('www') }}/images/logo/1699531332choose-logo.png"
+        />
+
+        <script src="{{ asset('www') }}/js/vendor/jquery-3.6.0.min.js"></script>
+        <style>
+            .taxi-moving-road {
+                display: block !important;
+            }
+            .passenger-reviews {
+                padding-top: 120px;
+            }
+        </style>
+    </head>
+    <body class="theme-red">
+        <div class="as-menu-wrapper">
+            <div class="as-menu-area text-center">
+                <button class="as-menu-toggle">
+                    <i class="fal fa-times"></i>
+                </button>
+                <div class="mobile-logo">
+                    <a href="index.html"
+                        ><img
+                            src="{{ asset('www') }}/images/logo/1699531332choose-logo.png"
+                            alt="Choose A Taxi"
+                    /></a>
+                </div>
+                <div class="as-mobile-menu">
+                    <ul>
+                        <li>
+                            <a href="index.html">Home</a>
+                        </li>
+                        <li><a href="about-us.html">About Us</a></li>
+                        <li class="menu-item-has-children">
+                            <a href="services.html">Services</a>
+                            <ul class="sub-menu">
+                                <li>
+                                    <a href="service/city-rental.html"
+                                        >City Rental</a
+                                    >
+                                </li>
+                                <li>
+                                    <a href="service/oneway-taxi.html"
+                                        >OneWay Taxi</a
+                                    >
+                                </li>
+                            </ul>
+                        </li>
+                        <li>
+                            <a href="blogs.html">Blogs</a>
+                        </li>
+                        <li class="menu-item-has-children">
+                            <a href="taxis.html">Taxis</a>
+                            <ul class="sub-menu">
+                                <li>
+                                    <a href="taxi/swift-dzire--equivalent.html"
+                                        >Swift Dzire & Equivalent</a
+                                    >
+                                </li>
+                            </ul>
+                        </li>
+                        <li><a href="contact-us.html">Contact Us</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="popup-search-box d-none d-lg-block">
+            <button class="searchClose"><i class="fal fa-times"></i></button>
+            <form action="#">
+                <input type="text" placeholder="What are you looking for" />
+                <button type="submit"><i class="fal fa-search"></i></button>
+            </form>
+        </div>
+
+        <div class="sidemenu-wrapper d-none d-lg-block">
+            <div class="sidemenu-content bg-title">
+                <button class="closeButton sideMenuCls">
+                    <i class="far fa-times"></i>
+                </button>
+                <div class="widget footer-widget">
+                    <h3 class="widget_title">About Choose A Taxi</h3>
+                    <div class="as-widget-about">
+                        <p class="footer-text"></p>
+                        <p>
+                            "Choose A Taxi" stands out as a premier
+                            transportation service committed to providing an
+                            unparalleled travel experience. Boasting a diverse
+                            fleet of meticulously maintained vehicles, the
+                            service caters to various preferences, from sleek
+                            sedans to spacious SUVs. What truly sets "Choose A
+                            Taxi" apart is its team of professional chauffeurs.
+                            Beyond their driving expertise, these individuals
+                            are trained to prioritize customer service, ensuring
+                            a warm greeting and a helpful attitude throughout
+                            your
+                        </p>
+                        <a
+                            href="contact-us.html"
+                            class="as-btn style3 style-skew"
+                        >
+                            <span class="btn-text">Contact Us</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <header class="as-header header-layout6">
+            <div class="header-top">
+                <div class="container">
+                    <div
+                        class="row justify-content-center justify-content-md-between align-items-center gy-2"
+                    >
+                        <div class="col-md-5 d-none d-md-block">
+                            <div class="header-links">
+                                <p class="text-white">
+                                    <marquee>
+                                        <b
+                                            >Taxi Booking Platform for all over
+                                            india!</b
+                                        >
+                                    </marquee>
+                                </p>
+                            </div>
+                        </div>
+                        <div class="col-auto">
+                            <div class="header-social">
+                                <span class="social-title">Follow Us:</span>
+                                <a href="#" target="_blank"
+                                    ><i class="fab fa-facebook-f"></i
+                                ></a>
+                                <a href="#" target="_blank"
+                                    ><i class="fab fa-twitter"></i
+                                ></a>
+                                <a href="#" target="_blank"
+                                    ><i class="fab fa-linkedin-in"></i
+                                ></a>
+                                <a href="#" target="_blank"
+                                    ><i class="fab fa-instagram"></i
+                                ></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="container">
+                <div class="menu-top">
+                    <div class="row align-items-center justify-content-between">
+                        <div class="col-sm-auto">
+                            <div class="header-logo">
+                                <a href="index.html"
+                                    ><img
+                                        src="{{ asset('www') }}/images/logo/1699531332choose-logo.png"
+                                        alt="Choose A Taxi"
+                                /></a>
+                            </div>
+                        </div>
+                        <div class="col-auto ms-auto d-none d-lg-block">
+                            <div class="info-card-wrap">
+                                <div class="info-card">
+                                    <div class="info-card_icon">
+                                        <i class="fal fa-envelope"></i>
+                                    </div>
+                                    <div class="info-card_content">
+                                        <p class="info-card_text">
+                                            Email Adress:
+                                        </p>
+                                        <a
+                                            href="mailto:info@chooseataxi.in"
+                                            class="info-card_link"
+                                            >info@chooseataxi.in</a
+                                        >
+                                    </div>
+                                </div>
+                                <div class="info-card">
+                                    <div class="info-card_icon">
+                                        <i class="fal fa-phone"></i>
+                                    </div>
+                                    <div class="info-card_content">
+                                        <p class="info-card_text">
+                                            Phone Number:
+                                        </p>
+                                        <a
+                                            href="tel:8058602516"
+                                            class="info-card_link"
+                                            >8058602516</a
+                                        >
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-auto ml-20 d-none d-sm-block">
+                            <div class="header-button">
+                                <a href="contact-us.html" class="as-btn"
+                                    >BOOK A TAXI</a
+                                >
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="sticky-wrapper">
+                <div class="sticky-active">
+                    <div class="menu-area">
+                        <div class="container">
+                            <div
+                                class="row justify-content-between align-items-center"
+                            >
+                                <div class="col-auto">
+                                    <nav class="main-menu d-none d-lg-block">
+                                        <ul>
+                                            <li>
+                                                <a href="index.html">Home</a>
+                                            </li>
+                                            <li>
+                                                <a href="about-us.html"
+                                                    >About Us</a
+                                                >
+                                            </li>
+                                            <li class="menu-item-has-children">
+                                                <a href="services.html"
+                                                    >Services</a
+                                                >
+                                                <ul class="sub-menu">
+                                                    <li>
+                                                        <a
+                                                            href="service/city-rental.html"
+                                                            >City Rental</a
+                                                        >
+                                                    </li>
+                                                    <li>
+                                                        <a
+                                                            href="service/oneway-taxi.html"
+                                                            >OneWay Taxi</a
+                                                        >
+                                                    </li>
+                                                </ul>
+                                            </li>
+                                            <li>
+                                                <a href="blogs.html">Blogs</a>
+                                            </li>
+                                            <li class="menu-item-has-children">
+                                                <a href="taxis.html">Taxis</a>
+                                                <ul class="sub-menu">
+                                                    <li>
+                                                        <a
+                                                            href="taxi/swift-dzire--equivalent.html"
+                                                            >Swift Dzire &
+                                                            Equivalent</a
+                                                        >
+                                                    </li>
+                                                </ul>
+                                            </li>
+                                            <li>
+                                                <a href="contact-us.html"
+                                                    >Contact Us</a
+                                                >
+                                            </li>
+                                        </ul>
+                                    </nav>
+                                    <button
+                                        class="as-menu-toggle d-inline-block d-lg-none"
+                                    >
+                                        <i class="far fa-bars"></i>
+                                    </button>
+                                </div>
+                                <!-- <div class="col-auto">
+                           <div class="header-button">
+                              <a href="#" class="icon-btn sideMenuToggler">
+                                 <i class="far fa-bars"></i>
+                              </a>
+                           </div>
+                        </div> -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <div
+            class="as-hero-wrapper hero-slider-4 as-carousel"
+            data-slide-show="1"
+            data-md-slide-show="1"
+            data-fade="true"
+            data-arrows="true"
+            data-xl-arrows="true"
+            data-ml-arrows="true"
+            data-lg-arrows="true"
+        >
+            <div class="as-hero-slide">
+                <div class="as-hero-bg">
+                    <img
+                        src="{{ asset('www') }}/images/1698923986outstation-taxi-cabs.jpg"
+                        alt="Choose A Taxi"
+                    />
+                </div>
+            </div>
+            <div class="as-hero-slide">
+                <div class="as-hero-bg">
+                    <img
+                        src="{{ asset('www') }}/images/169892397700003.jpg"
+                        alt="Choose A Taxi"
+                    />
+                </div>
+            </div>
+        </div>
+
+        <section class="home-search-form">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-12">
+                        <div class="trip-outer">
+                            <div class="trip-type-tabs">
+                                <ul
+                                    class="nav nav-tabs justify-content-center mb-2"
+                                >
+                                    <li>
+                                        <a
+                                            class="active"
+                                            data-bs-toggle="tab"
+                                            data-bs-target="#one_way"
+                                            >One Way</a
+                                        >
+                                    </li>
+                                    <li>
+                                        <a
+                                            data-bs-toggle="tab"
+                                            data-bs-target="#two"
+                                            >Round Trip</a
+                                        >
+                                    </li>
+                                    <li>
+                                        <a
+                                            data-bs-toggle="tab"
+                                            data-bs-target="#local"
+                                            >Local</a
+                                        >
+                                    </li>
+                                    <li>
+                                        <a
+                                            data-bs-toggle="tab"
+                                            data-bs-target="#airport"
+                                            >Airport</a
+                                        >
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="tab-content">
+                                <div class="tab-pane active" id="one_way">
+                                    <form
+                                        method="POST"
+                                        class="trip-type-frm"
+                                        action="https://chooseataxi.in/search-taxi.php"
+                                    >
+                                        <div class="row mt-3">
+                                            <div class="col-md-6 mb-3">
+                                                <input
+                                                    type="text"
+                                                    name="pickup"
+                                                    placeholder="From"
+                                                    class="form-control"
+                                                    required=""
+                                                    id="from_places1"
+                                                />
+                                                <input
+                                                    id="origin1"
+                                                    type="hidden"
+                                                    name="origin"
+                                                    required
+                                                />
+                                                <input
+                                                    id="origin1"
+                                                    type="hidden"
+                                                    name="origin"
+                                                    required=""
+                                                />
+                                            </div>
+                                            <div class="col-md-6 mb-3">
+                                                <input
+                                                    type="text"
+                                                    class="form-control pac-target-input"
+                                                    name="drop"
+                                                    placeholder="To"
+                                                    required=""
+                                                    id="to_places1"
+                                                    autocomplete="off"
+                                                />
+                                                <input
+                                                    id="destination1"
+                                                    type="hidden"
+                                                    name="destination"
+                                                    required=""
+                                                />
+                                            </div>
+
+                                            <input
+                                                type="hidden"
+                                                class="form-control"
+                                                name="distance"
+                                                id="distance1"
+                                                placeholder="Distance in Km.."
+                                                min="250"
+                                                pattern="[0-9]+([\.,][0-9]+)?"
+                                                required=""
+                                            />
+
+                                            <div class="col-md-4 mb-3">
+                                                <input
+                                                    type="text"
+                                                    class="form-control"
+                                                    name="phone"
+                                                    placeholder="Enter Your Mobile No."
+                                                    pattern="[0-9]{10}"
+                                                    required=""
+                                                />
+                                            </div>
+
+                                            <div class="col-md-4 mb-3">
+                                                <input
+                                                    type="text"
+                                                    id="datepicker1"
+                                                    name="pickup_date"
+                                                    class="form-control"
+                                                    placeholder="Pickup Date"
+                                                    required=""
+                                                />
+                                            </div>
+
+                                            <div class="col-md-4 mb-3">
+                                                <input
+                                                    type="text"
+                                                    name="pickup_time"
+                                                    class="form-control timepicker"
+                                                    placeholder="Pickup Time"
+                                                />
+                                            </div>
+
+                                            <div class="col-md-12"></div>
+                                            <div class="col-md-12 mb-3">
+                                                <input
+                                                    type="hidden"
+                                                    name="one_way"
+                                                    value="one_way"
+                                                />
+                                                <button
+                                                    type="submit"
+                                                    name="search-btn"
+                                                    class="as-btn small-btn m-auto d-block"
+                                                    style="
+                                                        color: #fff !important;
+                                                    "
+                                                >
+                                                    Search Cabs
+                                                    <i
+                                                        class="fa fa-arrow-circle-right"
+                                                        aria-hidden="true"
+                                                    ></i>
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </form>
+                                </div>
+
+                                <div class="tab-pane" id="two">
+                                    <form
+                                        method="POST"
+                                        class="trip-type-frm"
+                                        action="https://chooseataxi.in/round-search-taxi.php"
+                                    >
+                                        <div class="row mt-3">
+                                            <div class="col-md-6 mb-3">
+                                                <input
+                                                    type="text"
+                                                    class="form-control"
+                                                    name="pickup"
+                                                    placeholder="From"
+                                                    required=""
+                                                    id="from_places"
+                                                />
+                                                <input
+                                                    id="origin"
+                                                    type="hidden"
+                                                    name="origin"
+                                                    required
+                                                />
+                                            </div>
+                                            <div
+                                                class="col-md-6 mb-3 position-relative"
+                                            >
+                                                <input
+                                                    type="text"
+                                                    class="form-control pac-target-input"
+                                                    name="drop[]"
+                                                    placeholder="To"
+                                                    required=""
+                                                    id="to_places"
+                                                    autocomplete="off"
+                                                />
+                                                <input
+                                                    id="destination"
+                                                    type="hidden"
+                                                    name="destination"
+                                                    required=""
+                                                />
+                                            </div>
+
+                                            <div class="col-md-12 mb-2 wrappr">
+                                                <div
+                                                    class="row"
+                                                    id="rt_inners"
+                                                ></div>
+                                                <div class="row">
+                                                    <div
+                                                        class="col-md-12"
+                                                        id="rt_inner"
+                                                    >
+                                                        <a
+                                                            href="#"
+                                                            class="addmore label my-small-btn"
+                                                            ><b
+                                                                >Add More
+                                                                Locations</b
+                                                            ></a
+                                                        >
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <input
+                                                type="hidden"
+                                                class="form-control"
+                                                name="distance"
+                                                id="distance"
+                                                placeholder="Distance in Km.."
+                                                min="250"
+                                                pattern="[0-9]+([\.,][0-9]+)?"
+                                                required=""
+                                            />
+
+                                            <div class="col-md-3 mb-3">
+                                                <input
+                                                    type="text"
+                                                    class="form-control"
+                                                    name="phone"
+                                                    placeholder="Enter Your Mobile No."
+                                                    pattern="[0-9]{10}"
+                                                    required=""
+                                                />
+                                            </div>
+
+                                            <div class="col-md-3 mb-3">
+                                                <input
+                                                    type="text"
+                                                    id="datepicker2"
+                                                    class="form-control"
+                                                    name="pickup_date"
+                                                    placeholder="Pickup Date"
+                                                    required=""
+                                                />
+                                            </div>
+                                            <div class="col-md-3 mb-3">
+                                                <input
+                                                    type="text"
+                                                    id="datepicker3"
+                                                    class="form-control"
+                                                    name="drop_date"
+                                                    placeholder="Return Date"
+                                                    required=""
+                                                />
+                                            </div>
+                                            <div class="col-md-3 mb-3">
+                                                <input
+                                                    type="text"
+                                                    name="pickup_time"
+                                                    class="form-control timepicker"
+                                                    placeholder="Pickup Time"
+                                                />
+                                            </div>
+
+                                            <div class="col-md-12 mb-3">
+                                                <input
+                                                    type="hidden"
+                                                    name="one_way"
+                                                    value="round_trip"
+                                                />
+                                                <button
+                                                    type="submit"
+                                                    name="search-btn"
+                                                    class="as-btn small-btn m-auto d-block"
+                                                    style="
+                                                        color: #fff !important;
+                                                    "
+                                                >
+                                                    Search Cabs
+                                                    <i
+                                                        class="fa fa-arrow-circle-right"
+                                                        aria-hidden="true"
+                                                    ></i>
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </form>
+                                </div>
+
+                                <div class="tab-pane" id="local">
+                                    <!--Banner Form Content Start-->
+                                    <form
+                                        method="POST"
+                                        class="trip-type-frm"
+                                        action="https://chooseataxi.in/search-taxi.php"
+                                    >
+                                        <div class="row mt-3">
+                                            <div class="col-md-6 mb-3">
+                                                <input
+                                                    type="text"
+                                                    class="form-control"
+                                                    name="pickup"
+                                                    placeholder="From"
+                                                    required=""
+                                                    id="from_places2"
+                                                />
+                                                <input
+                                                    id="origin"
+                                                    type="hidden"
+                                                    name="origin"
+                                                    required
+                                                />
+                                                <input
+                                                    id="origin2"
+                                                    type="hidden"
+                                                    name="origin"
+                                                    required=""
+                                                />
+                                            </div>
+
+                                            <div class="col-md-6 mb-3">
+                                                <select
+                                                    class="form-control"
+                                                    name="distance"
+                                                    required
+                                                >
+                                                    <option value="">
+                                                        Distance in KM.
+                                                    </option>
+                                                    <option value="40">
+                                                        40km/4hr.
+                                                    </option>
+                                                    <option value="80">
+                                                        80km/8hr.
+                                                    </option>
+                                                    <option value="120">
+                                                        120km/12hr.
+                                                    </option>
+                                                </select>
+                                            </div>
+
+                                            <div class="col-md-4 mb-3">
+                                                <input
+                                                    type="text"
+                                                    class="form-control"
+                                                    name="phone"
+                                                    placeholder="Enter Your Mobile No."
+                                                    pattern="[0-9]{10}"
+                                                    required=""
+                                                />
+                                            </div>
+
+                                            <div class="col-md-4 mb-3">
+                                                <input
+                                                    type="text"
+                                                    id="datepicker"
+                                                    class="form-control"
+                                                    name="pickup_date"
+                                                    placeholder="Pickup Date"
+                                                    required=""
+                                                />
+                                            </div>
+
+                                            <div class="col-md-4 mb-3">
+                                                <input
+                                                    type="text"
+                                                    name="pickup_time"
+                                                    class="form-control timepicker"
+                                                    placeholder="Pickup Time"
+                                                />
+                                            </div>
+
+                                            <div class="col-md-12 mb-3">
+                                                <input
+                                                    type="hidden"
+                                                    name="one_way"
+                                                    value="Local"
+                                                />
+                                                <button
+                                                    type="submit"
+                                                    name="search-btn"
+                                                    class="as-btn small-btn m-auto d-block"
+                                                    style="
+                                                        color: #fff !important;
+                                                    "
+                                                >
+                                                    Search Cabs
+                                                    <i
+                                                        class="fa fa-arrow-circle-right"
+                                                        aria-hidden="true"
+                                                    ></i>
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </form>
+                                </div>
+
+                                <div class="tab-pane" id="airport">
+                                    <!--Banner Form Content Start-->
+                                    <form
+                                        method="POST"
+                                        class="trip-type-frm"
+                                        action="https://chooseataxi.in/search-taxi.php"
+                                    >
+                                        <div class="row mt-3">
+                                            <div class="col-md-6 mb-3">
+                                                <input
+                                                    type="text"
+                                                    class="form-control"
+                                                    name="pickup"
+                                                    placeholder="Pickup Locations"
+                                                    required=""
+                                                    id="from_places3"
+                                                />
+                                                <input
+                                                    id="origin3"
+                                                    type="hidden"
+                                                    name="origin"
+                                                    required
+                                                />
+                                            </div>
+                                            <div class="col-md-6 mb-3">
+                                                <input
+                                                    type="text"
+                                                    class="form-control pac-target-input"
+                                                    name="drop"
+                                                    placeholder="To"
+                                                    required=""
+                                                    id="to_places3"
+                                                    autocomplete="off"
+                                                />
+                                                <input
+                                                    id="destination3"
+                                                    type="hidden"
+                                                    name="destination"
+                                                    required=""
+                                                />
+                                            </div>
+
+                                            <input
+                                                type="hidden"
+                                                class="form-control"
+                                                name="distance"
+                                                id="distance3"
+                                                placeholder="Distance in Km.."
+                                                min="250"
+                                                pattern="[0-9]+([\.,][0-9]+)?"
+                                                required=""
+                                            />
+
+                                            <div class="col-md-4 mb-3">
+                                                <input
+                                                    type="text"
+                                                    class="form-control"
+                                                    name="phone"
+                                                    placeholder="Enter Your Mobile No."
+                                                    pattern="[0-9]{10}"
+                                                    required=""
+                                                />
+                                            </div>
+
+                                            <div class="col-md-4 mb-3">
+                                                <input
+                                                    type="text"
+                                                    id="datepicker5"
+                                                    class="form-control"
+                                                    name="pickup_date"
+                                                    placeholder="Select Pickup Date"
+                                                    required=""
+                                                />
+                                            </div>
+
+                                            <div class="col-md-4">
+                                                <input
+                                                    type="text"
+                                                    name="pickup_time"
+                                                    class="form-control timepicker"
+                                                    placeholder="Pickup Time"
+                                                />
+                                            </div>
+
+                                            <div class="col-md-12 mb-3">
+                                                <input
+                                                    type="hidden"
+                                                    name="one_way"
+                                                    value="Airport"
+                                                />
+                                                <button
+                                                    type="submit"
+                                                    name="search-btn"
+                                                    class="as-btn small-btn m-auto d-block"
+                                                    style="
+                                                        color: #fff !important;
+                                                    "
+                                                >
+                                                    Search Cabs
+                                                    <i
+                                                        class="fa fa-arrow-circle-right"
+                                                        aria-hidden="true"
+                                                    ></i>
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-smoke bg-top-center space ptb-50">
+            <div class="container">
+                <div class="title-area text-center">
+                    <span class="sub-title">WE PROVIDE SERVICES</span>
+                    <h2 class="sec-title">Our Services</h2>
+                </div>
+                <div
+                    class="row as-carousel"
+                    data-slide-show="3"
+                    data-lg-slide-show="2"
+                    data-md-slide-show="2"
+                >
+                    <div class="col-md-4">
+                        <div class="service-block">
+                            <div class="service-block_img">
+                                <img
+                                    src="{{ asset('www') }}/images/1698928268cab-service-in-indore.jpg"
+                                    alt="Choose A Taxi"
+                                />
+                            </div>
+                            <div class="service-block_content">
+                                <h3 class="service-block_title">
+                                    <a href="service/city-rental.html"
+                                        >City Rental</a
+                                    >
+                                </h3>
+                                <p class="service-block_text">
+                                    Grab the Best Deals on Local Cab
+                                    ServiceDelhi, the capital of India,
+                                    accommoda..
+                                </p>
+                                <a
+                                    href="service/city-rental.html"
+                                    class="layer-btn"
+                                    tabindex="0"
+                                    >Read More</a
+                                >
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="service-block">
+                            <div class="service-block_img">
+                                <img
+                                    src="{{ asset('www') }}/images/1702999978%e2%80%94Pngtree%e2%80%94delivery%20taxi%20service%20with%20smartphone_7256672.png"
+                                    alt="Choose A Taxi"
+                                />
+                            </div>
+                            <div class="service-block_content">
+                                <h3 class="service-block_title">
+                                    <a href="service/oneway-taxi.html"
+                                        >OneWay Taxi</a
+                                    >
+                                </h3>
+                                <p class="service-block_text">
+                                    Choose a taxi is one of the best one way
+                                    taxi provider companies.We offer a pan-India
+                                    oneway service through our online portal...
+                                </p>
+                                <a
+                                    href="service/oneway-taxi.html"
+                                    class="layer-btn"
+                                    tabindex="0"
+                                    >Read More</a
+                                >
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="space ptb-50">
+            <div class="container">
+                <div class="title-area text-center">
+                    <span class="sub-title">Our Work Process & Features</span>
+                    <h2 class="sec-title">Why Choose Choose A Taxi</h2>
+                </div>
+                <div class="process-box-wrap">
+                    <div class="process-box">
+                        <div class="process-box_icon">
+                            <i class="fa-thin fa-shield-heart"></i>
+                            <span class="process-box_num">01</span>
+                        </div>
+                        <h3 class="process-box_title">SAFE GUARANTEE</h3>
+                        <p class="process-box_text">
+                            We give 100% guarantee for safety, because our
+                            drivers are verified.
+                        </p>
+                    </div>
+                    <div class="process-box style2">
+                        <div class="process-box_icon">
+                            <i class="fa-thin fa-car-building"></i>
+                            <span class="process-box_num">02</span>
+                        </div>
+                        <h3 class="process-box_title">Fastest Pickups</h3>
+                        <p class="process-box_text">
+                            Our drivers & teams are very fastest for pickups and
+                            always on time.
+                        </p>
+                    </div>
+                    <div class="process-box">
+                        <div class="process-box_icon">
+                            <i class="fa-thin fa-indian-rupee-sign"></i>
+                            <span class="process-box_num">03</span>
+                        </div>
+                        <h3 class="process-box_title">Competitive Pricing</h3>
+                        <p class="process-box_text">
+                            We believe in providing value for your money.
+                        </p>
+                    </div>
+                    <div class="process-box style2">
+                        <div class="process-box_icon">
+                            <i class="fa-thin fa-user-shield"></i>
+                            <span class="process-box_num">04</span>
+                        </div>
+                        <h3 class="process-box_title">24/7 Availability</h3>
+                        <p class="process-box_text">
+                            We you have access to our taxi services whenever you
+                            need them.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-smoke space ptb-50" id="about-sec">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-md-6 mb-40 mb-xl-0">
+                        <div class="img-box4 style2">
+                            <div class="img1">
+                                <img
+                                    src="{{ asset('www') }}/img/normal/about_6_1.jpg"
+                                    alt="About"
+                                />
+                            </div>
+                            <div class="img2">
+                                <img
+                                    src="{{ asset('www') }}/images/1680001900about_1_2.jpg"
+                                    alt="Choose A Taxi"
+                                />
+                            </div>
+                            <div class="as-experience">
+                                <h3 class="experience-year">
+                                    <span class="counter-number">10</span>+
+                                </h3>
+                                <p class="experience-text">Years Experience</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="ps-xxl-4 ms-xxl-3">
+                            <div class="title-area mb-35">
+                                <span class="sub-title">More About Us</span>
+                                <h2 class="sec-title text-capitalize">
+                                    MOST TRUSTED CAB COMPANY IN DELHI
+                                </h2>
+                            </div>
+                            <p class="mt-n2 mb-30">
+                                "Choose A Taxi" stands out as a premier
+                                transportation service committed to providing an
+                                unparalleled travel experience. Boasting a
+                                diverse fleet of meticulously maintained
+                                vehicles, the service caters to various
+                                preferences, from sleek sedans to spacious SUVs.
+                                What truly sets "Choose A Taxi" apa..
+                            </p>
+                            <div class="about-feature-wrap">
+                                <div class="about-feature">
+                                    <div class="about-feature_icon">
+                                        <img
+                                            src="{{ asset('www') }}/img/icon/about-feature_1.svg"
+                                            alt="Icon"
+                                        />
+                                    </div>
+                                    <div class="media-body">
+                                        <h3 class="about-feature_title">
+                                            Best Taxi Company
+                                        </h3>
+                                        <p class="about-feature_text">
+                                            Elevate your journey with the
+                                            pinnacle of reliability and comfort.
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="about-feature">
+                                    <div class="about-feature_icon">
+                                        <img
+                                            src="{{ asset('www') }}/img/icon/about-feature_2.svg"
+                                            alt="Icon"
+                                        />
+                                    </div>
+                                    <div class="media-body">
+                                        <h3 class="about-feature_title">
+                                            Long Distance Trip
+                                        </h3>
+                                        <p class="about-feature_text">
+                                            Where every mile feels like a
+                                            seamless adventure on the road to
+                                            excellence.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                            <a href="about-us.html" class="as-btn">Read More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- OUT TAXIS SECTION -->
+        <section class="space ptb-50">
+            <div class="container position-relative">
+                <div class="title-area text-center">
+                    <span class="sub-title">Our Service Taxi</span>
+                    <h2 class="sec-title">Our Taxi Rate</h2>
+                </div>
+
+                <div class="center-arrow-slider">
+                    <div class="arrow-slider">
+                        <div class="sec-btn">
+                            <div class="icon-box">
+                                <button
+                                    data-slick-prev="#taxi_slider"
+                                    class="slick-arrow default"
+                                >
+                                    <i class="far fa-arrow-left"></i>
+                                </button>
+                                <button
+                                    data-slick-next="#taxi_slider"
+                                    class="slick-arrow default"
+                                >
+                                    <i class="far fa-arrow-right"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div
+                    class="row as-carousel"
+                    id="taxi_slider"
+                    data-slide-show="3"
+                    data-lg-slide-show="2"
+                    data-md-slide-show="2"
+                >
+                    <div class="col-md-4 col-sm-6">
+                        <div class="taxi-box">
+                            <div class="taxi-box_img">
+                                <a href="taxi/swift-dzire--equivalent.html">
+                                    <img
+                                        src="{{ asset('www') }}/images/168034492616430152150e0da2818b70f0eed5f478bd4a893b13.png"
+                                        alt="Swift Dzire & Equivalent"
+                                    />
+                                </a>
+                            </div>
+                            <h3 class="taxi-box_title">
+                                <a href="taxi/swift-dzire--equivalent.html"
+                                    >Swift Dzire & Equivalent</a
+                                >
+                            </h3>
+                            <p class="taxi-box_rate">₹12/km</p>
+                            <div class="taxi-feature">
+                                <div class="taxi-feature_icon">
+                                    <img
+                                        src="{{ asset('www') }}/img/icon/taxi_f_1_2.svg"
+                                        alt="png"
+                                    />
+                                </div>
+                                <h3 class="taxi-feature_title">Seats:</h3>
+                                <span class="taxi-feature_info">4+1</span>
+                            </div>
+                            <div class="taxi-feature">
+                                <div class="taxi-feature_icon">
+                                    <img
+                                        src="{{ asset('www') }}/img/icon/taxi_f_1_3.svg"
+                                        alt="png"
+                                    />
+                                </div>
+                                <h3 class="taxi-feature_title">
+                                    Driver Charges:
+                                </h3>
+                                <span class="taxi-feature_info">₹250</span>
+                            </div>
+                            <div class="taxi-feature">
+                                <div class="taxi-feature_icon">
+                                    <img
+                                        src="{{ asset('www') }}/img/icon/taxi_f_1_5.svg"
+                                        alt="png"
+                                    />
+                                </div>
+                                <h3 class="taxi-feature_title">
+                                    Air Condition:
+                                </h3>
+                                <span class="taxi-feature_info">Yes</span>
+                            </div>
+                            <a
+                                href="taxi/swift-dzire--equivalent.html"
+                                class="as-btn"
+                                >Book Now</a
+                            >
+                        </div>
+                    </div>
+                    <div class="col-md-4 col-sm-6">
+                        <div class="taxi-box">
+                            <div class="taxi-box_img">
+                                <a href="taxi/toyota-etios.html">
+                                    <img
+                                        src="{{ asset('www') }}/images/1691051152etios-1.png"
+                                        alt="Toyota Etios"
+                                    />
+                                </a>
+                            </div>
+                            <h3 class="taxi-box_title">
+                                <a href="taxi/toyota-etios.html"
+                                    >Toyota Etios</a
+                                >
+                            </h3>
+                            <p class="taxi-box_rate">₹12/km</p>
+                            <div class="taxi-feature">
+                                <div class="taxi-feature_icon">
+                                    <img
+                                        src="{{ asset('www') }}/img/icon/taxi_f_1_2.svg"
+                                        alt="png"
+                                    />
+                                </div>
+                                <h3 class="taxi-feature_title">Seats:</h3>
+                                <span class="taxi-feature_info">4+1</span>
+                            </div>
+                            <div class="taxi-feature">
+                                <div class="taxi-feature_icon">
+                                    <img
+                                        src="{{ asset('www') }}/img/icon/taxi_f_1_3.svg"
+                                        alt="png"
+                                    />
+                                </div>
+                                <h3 class="taxi-feature_title">
+                                    Driver Charges:
+                                </h3>
+                                <span class="taxi-feature_info">₹300</span>
+                            </div>
+                            <div class="taxi-feature">
+                                <div class="taxi-feature_icon">
+                                    <img
+                                        src="{{ asset('www') }}/img/icon/taxi_f_1_5.svg"
+                                        alt="png"
+                                    />
+                                </div>
+                                <h3 class="taxi-feature_title">
+                                    Air Condition:
+                                </h3>
+                                <span class="taxi-feature_info">Yes</span>
+                            </div>
+                            <a href="taxi/toyota-etios.html" class="as-btn"
+                                >Book Now</a
+                            >
+                        </div>
+                    </div>
+                    <div class="col-md-4 col-sm-6">
+                        <div class="taxi-box">
+                            <div class="taxi-box_img">
+                                <a href="taxi/ertiga-/-innova--equivalent.html">
+                                    <img
+                                        src="{{ asset('www') }}/images/1702993599Daco_5224430.png"
+                                        alt="Ertiga / Innova & Equivalent"
+                                    />
+                                </a>
+                            </div>
+                            <h3 class="taxi-box_title">
+                                <a href="taxi/ertiga-/-innova--equivalent.html"
+                                    >Ertiga / Innova & Equivalent</a
+                                >
+                            </h3>
+                            <p class="taxi-box_rate">₹15/km</p>
+                            <div class="taxi-feature">
+                                <div class="taxi-feature_icon">
+                                    <img
+                                        src="{{ asset('www') }}/img/icon/taxi_f_1_2.svg"
+                                        alt="png"
+                                    />
+                                </div>
+                                <h3 class="taxi-feature_title">Seats:</h3>
+                                <span class="taxi-feature_info">6+1</span>
+                            </div>
+                            <div class="taxi-feature">
+                                <div class="taxi-feature_icon">
+                                    <img
+                                        src="{{ asset('www') }}/img/icon/taxi_f_1_3.svg"
+                                        alt="png"
+                                    />
+                                </div>
+                                <h3 class="taxi-feature_title">
+                                    Driver Charges:
+                                </h3>
+                                <span class="taxi-feature_info">₹300</span>
+                            </div>
+                            <div class="taxi-feature">
+                                <div class="taxi-feature_icon">
+                                    <img
+                                        src="{{ asset('www') }}/img/icon/taxi_f_1_5.svg"
+                                        alt="png"
+                                    />
+                                </div>
+                                <h3 class="taxi-feature_title">
+                                    Air Condition:
+                                </h3>
+                                <span class="taxi-feature_info">Yes</span>
+                            </div>
+                            <a
+                                href="taxi/ertiga-/-innova--equivalent.html"
+                                class="as-btn"
+                                >Book Now</a
+                            >
+                        </div>
+                    </div>
+                    <div class="col-md-4 col-sm-6">
+                        <div class="taxi-box">
+                            <div class="taxi-box_img">
+                                <a href="taxi/innova-crysta.html">
+                                    <img
+                                        src="{{ asset('www') }}/images/1691052869innova-crysta.jpg"
+                                        alt="Innova Crysta"
+                                    />
+                                </a>
+                            </div>
+                            <h3 class="taxi-box_title">
+                                <a href="taxi/innova-crysta.html"
+                                    >Innova Crysta</a
+                                >
+                            </h3>
+                            <p class="taxi-box_rate">₹18/km</p>
+                            <div class="taxi-feature">
+                                <div class="taxi-feature_icon">
+                                    <img
+                                        src="{{ asset('www') }}/img/icon/taxi_f_1_2.svg"
+                                        alt="png"
+                                    />
+                                </div>
+                                <h3 class="taxi-feature_title">Seats:</h3>
+                                <span class="taxi-feature_info">7+1</span>
+                            </div>
+                            <div class="taxi-feature">
+                                <div class="taxi-feature_icon">
+                                    <img
+                                        src="{{ asset('www') }}/img/icon/taxi_f_1_3.svg"
+                                        alt="png"
+                                    />
+                                </div>
+                                <h3 class="taxi-feature_title">
+                                    Driver Charges:
+                                </h3>
+                                <span class="taxi-feature_info">₹300</span>
+                            </div>
+                            <div class="taxi-feature">
+                                <div class="taxi-feature_icon">
+                                    <img
+                                        src="{{ asset('www') }}/img/icon/taxi_f_1_5.svg"
+                                        alt="png"
+                                    />
+                                </div>
+                                <h3 class="taxi-feature_title">
+                                    Air Condition:
+                                </h3>
+                                <span class="taxi-feature_info">Yes</span>
+                            </div>
+                            <a href="taxi/innova-crysta.html" class="as-btn"
+                                >Book Now</a
+                            >
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div
+            class="space background-image ptb-50"
+            style="background-image: url('{{ asset('www') }}/img/bg/cta_bg_1.jpg')"
+        >
+            <div class="container">
+                <div class="row">
+                    <div class="col-xl-7 col-lg-8 text-center text-md-start">
+                        <h5 class="mt-n2 mb-20 text-white">
+                            CALL US TO BOOK A TAXI
+                        </h5>
+                        <a href="tel:8058602516" class="call-big">8058602516</a>
+                        <p class="text-white fs-lg mb-35">
+                            "Book your ride now and experience the best cab
+                            service in town - hassle-free and affordable!"
+                        </p>
+                        <a
+                            href="taxis.html"
+                            class="as-btn style-skew text-white"
+                            ><span class="btn-text">Discover More</span></a
+                        >
+                    </div>
+                </div>
+            </div>
+        </div>
+        <section
+            class="space ptb-50"
+            data-bg-src="{{ asset('www') }}/img/bg/testi_bg_1.jpg"
+        >
+            <div class="container">
+                <div
+                    class="row justify-content-center justify-content-lg-between align-items-center"
+                >
+                    <div class="col-lg-6">
+                        <div class="title-area text-center text-lg-start">
+                            <span class="sub-title">Client’s Testimonial</span>
+                            <h2 class="sec-title">Our Happy Client’s Review</h2>
+                        </div>
+                    </div>
+                    <div class="col-auto">
+                        <div class="sec-btn mb-0">
+                            <div class="icon-box">
+                                <button
+                                    data-slick-prev="#testi-slide-1"
+                                    class="slick-arrow default"
+                                >
+                                    <i class="far fa-arrow-left"></i>
+                                </button>
+                                <button
+                                    data-slick-next="#testi-slide-1"
+                                    class="slick-arrow default"
+                                >
+                                    <i class="far fa-arrow-right"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="container as-container">
+                <div
+                    class="row slider-shadow as-carousel"
+                    id="testi-slide-1"
+                    data-slide-show="3"
+                    data-lg-slide-show="2"
+                    data-md-slide-show="2"
+                >
+                    <div class="col-md-4">
+                        <div class="testi-card">
+                            <p class="testi-card_text">
+                                “"Outstanding service from Choose A Taxi!
+                                Impeccably maintained cars, courteous drivers,
+                                and always on time. A top-tier choice for
+                                reliable and comfortable transportation."”
+                            </p>
+                            <div class="testi-card_profile">
+                                <div class="testi-card_img">
+                                    <img
+                                        src="{{ asset('www') }}/images/1680093057avater_1.jpg"
+                                        alt="Aryan Kumar"
+                                        class="img-fluid review-img"
+                                    />
+                                </div>
+                                <div class="testi-card_info">
+                                    <h3 class="testi-card_name">Aryan Kumar</h3>
+                                    <span class="testi-card_desig"
+                                        >Chandigarh</span
+                                    >
+                                </div>
+                            </div>
+                            <div class="testi-card_icon">
+                                <i class="fas fa-quote-right"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="testi-card">
+                            <p class="testi-card_text">
+                                “"Choose A Taxi exceeded my expectations! The
+                                driver was not only punctual but also friendly
+                                and knowledgeable about the city. The
+                                transparent pricing and ease of booking make
+                                them my go-to transportation option."”
+                            </p>
+                            <div class="testi-card_profile">
+                                <div class="testi-card_img">
+                                    <img
+                                        src="{{ asset('www') }}/images/1680093046avater_3.jpg"
+                                        alt="Deepika "
+                                        class="img-fluid review-img"
+                                    />
+                                </div>
+                                <div class="testi-card_info">
+                                    <h3 class="testi-card_name">Deepika</h3>
+                                    <span class="testi-card_desig"
+                                        >New Delhi</span
+                                    >
+                                </div>
+                            </div>
+                            <div class="testi-card_icon">
+                                <i class="fas fa-quote-right"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="testi-card">
+                            <p class="testi-card_text">
+                                “"Five stars for Choose A Taxi! The fleet
+                                diversity is impressive, and the safety measures
+                                are reassuring. Whether it's a quick trip or an
+                                airport transfer, they consistently deliver a
+                                seamless and enjoyable ride."”
+                            </p>
+                            <div class="testi-card_profile">
+                                <div class="testi-card_img">
+                                    <img
+                                        src="{{ asset('www') }}/images/1680093030avater_2.jpg"
+                                        alt="Rakesh Gupta"
+                                        class="img-fluid review-img"
+                                    />
+                                </div>
+                                <div class="testi-card_info">
+                                    <h3 class="testi-card_name">
+                                        Rakesh Gupta
+                                    </h3>
+                                    <span class="testi-card_desig">Delhi</span>
+                                </div>
+                            </div>
+                            <div class="testi-card_icon">
+                                <i class="fas fa-quote-right"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section
+            class="bg-title ptb-50 background-image"
+            data-overlay="overlay1"
+            data-opacity="8"
+            style="background-image: url(_{{ asset('www') }}/img/bg/counter_bg_1.html)"
+        >
+            <div class="container">
+                <div class="counter-wrap">
+                    <div class="counter-line"></div>
+                    <div class="row gy-40">
+                        <div class="col-sm-6 col-lg-3">
+                            <div class="counter-card">
+                                <div class="counter-card_icon">
+                                    <img
+                                        src="{{ asset('www') }}/img/icon/counter_1_1.svg"
+                                        alt="icon"
+                                    />
+                                </div>
+                                <h3 class="counter-card_number">
+                                    <span class="counter-number">10</span>+
+                                </h3>
+                                <p class="counter-card_text">
+                                    Special Vehicles
+                                </p>
+                            </div>
+                        </div>
+                        <div class="col-sm-6 col-lg-3">
+                            <div class="counter-card">
+                                <div class="counter-card_icon">
+                                    <img
+                                        src="{{ asset('www') }}/img/icon/counter_1_2.svg"
+                                        alt="icon"
+                                    />
+                                </div>
+                                <h3 class="counter-card_number">
+                                    <span class="counter-number">26,642</span>
+                                </h3>
+                                <p class="counter-card_text">Road Trips Done</p>
+                            </div>
+                        </div>
+                        <div class="col-sm-6 col-lg-3">
+                            <div class="counter-card">
+                                <div class="counter-card_icon">
+                                    <img
+                                        src="{{ asset('www') }}/img/icon/counter_1_3.svg"
+                                        alt="icon"
+                                    />
+                                </div>
+                                <h3 class="counter-card_number">
+                                    <span class="counter-number">1,000</span>+
+                                </h3>
+                                <p class="counter-card_text">City Covered</p>
+                            </div>
+                        </div>
+                        <div class="col-sm-6 col-lg-3">
+                            <div class="counter-card">
+                                <div class="counter-card_icon">
+                                    <img
+                                        src="{{ asset('www') }}/img/icon/counter_1_4.svg"
+                                        alt="icon"
+                                    />
+                                </div>
+                                <h3 class="counter-card_number">
+                                    <span class="counter-number">25,000</span>
+                                </h3>
+                                <p class="counter-card_text">
+                                    Satisfied Clients
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-smoke ptb-50">
+            <div class="container">
+                <div class="title-area text-center">
+                    <span class="sub-title">Our News Updates</span>
+                    <h2 class="sec-title">Latest News Blogs</h2>
+                </div>
+                <div
+                    class="row as-carousel"
+                    data-slide-show="3"
+                    data-lg-slide-show="2"
+                    data-md-slide-show="2"
+                    data-sm-slide-show="1"
+                    data-arrows="true"
+                    data-xl-arrows="true"
+                    data-ml-arrows="true"
+                >
+                    <div class="col-md-6 col-xl-4">
+                        <div class="blog-card">
+                            <div class="blog-img">
+                                <a
+                                    href="blog/best-trusted-cab-company-in-india.html"
+                                >
+                                    <img
+                                        src="{{ asset('www') }}/images/1698992673taxi-app.webp"
+                                        alt="Best Trusted Cab Company in India"
+                                    />
+                                </a>
+                                <a class="category"> </a>
+                            </div>
+                            <div class="blog-content">
+                                <h3 class="blog-title">
+                                    <a
+                                        href="blog/best-trusted-cab-company-in-india.html"
+                                        >Best Trusted Cab Company in India</a
+                                    >
+                                </h3>
+                                <p class="text-white"></p>
+                                <p>
+                                    In the vast and bustling landscape of
+                                    transport..
+                                </p>
+                                <div class="blog-meta style2">
+                                    <a>13-Sep-2021</a>
+                                    <a>By Admin</a>
+                                </div>
+                                <a
+                                    href="blog/best-trusted-cab-company-in-india.html"
+                                    class="link-btn"
+                                    >Read More <i class="fas fa-arrow-right"></i
+                                ></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div
+            class="z-index-common"
+            data-pos-for=".footer-wrapper"
+            data-sec-pos="bottom-half"
+        >
+            <div class="container">
+                <div
+                    class="contact-card"
+                    data-bg-src="{{ asset('www') }}/img/bg/pattern_bg_3.png"
+                >
+                    <div class="info-card style3">
+                        <div class="info-card_icon">
+                            <i class="fal fa-envelope"></i>
+                        </div>
+                        <div class="info-card_content">
+                            <p class="info-card_text">Email Address</p>
+                            <a
+                                href="mailto:info@chooseataxi.in"
+                                class="info-card_link"
+                                >info@chooseataxi.in</a
+                            >
+                        </div>
+                    </div>
+                    <div class="info-card style3 active">
+                        <div class="info-card_icon">
+                            <i class="fal fa-phone"></i>
+                        </div>
+                        <div class="info-card_content">
+                            <p class="info-card_text">Phone Number</p>
+                            <a href="tel:8058602516" class="info-card_link"
+                                >8058602516</a
+                            >
+                            <br />
+                            <a href="tel:8619144832" class="info-card_link"
+                                >8619144832</a
+                            >
+                        </div>
+                    </div>
+                    <div class="info-card style3">
+                        <div class="info-card_icon">
+                            <i class="fal fa-location-dot"></i>
+                        </div>
+                        <div class="info-card_content">
+                            <p class="info-card_text">Our Address</p>
+                            <a href="javascript:void(0)" class="info-card_link"
+                                >40, Ashok Vihar Phase-3 Ext. Gurgaon-122001</a
+                            >
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <footer class="footer-wrapper footer-layout1">
+            <div class="widget-area">
+                <div class="container">
+                    <div class="row justify-content-between">
+                        <div class="col-md-3">
+                            <div class="widget footer-widget">
+                                <h3 class="widget_title">
+                                    About Choose A Taxi
+                                </h3>
+                                <div class="as-widget-about">
+                                    <p class="footer-text mb-0">
+                                        “"Choose A Taxi" stands out as a premier
+                                        transportation service committed to
+                                        providing an unparalleled travel
+                                        experien..”
+                                    </p>
+                                    <a href="about-us.html" class="text-white"
+                                        >Read More</a
+                                    >
+                                    <div class="as-social style2 mt-3">
+                                        <a href="#" target="_blank"
+                                            ><i class="fab fa-facebook-f"></i
+                                        ></a>
+                                        <a href="#" target="_blank"
+                                            ><i class="fab fa-twitter"></i
+                                        ></a>
+                                        <a href="#" target="_blank"
+                                            ><i class="fab fa-linkedin-in"></i
+                                        ></a>
+                                        <a href="#" target="_blank"
+                                            ><i class="fab fa-instagram"></i
+                                        ></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-2">
+                            <div class="widget widget_nav_menu footer-widget">
+                                <h3 class="widget_title">Quick links</h3>
+                                <div class="menu-all-pages-container">
+                                    <ul class="menu">
+                                        <li>
+                                            <a href="about-us.html">About Us</a>
+                                        </li>
+                                        <li><a href="taxis.html">Taxis</a></li>
+                                        <li>
+                                            <a href="gallery.html">Gallery</a>
+                                        </li>
+                                        <li><a href="blogs.html">Blogs</a></li>
+                                        <li>
+                                            <a href="contact-us.html"
+                                                >Contact Us</a
+                                            >
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-2 col-6">
+                            <div class="widget widget_nav_menu footer-widget">
+                                <h3 class="widget_title">Our Services</h3>
+                                <div class="menu-all-pages-container">
+                                    <ul class="menu">
+                                        <li>
+                                            <a href="service/city-rental.html"
+                                                >City Rental</a
+                                            >
+                                        </li>
+                                        <li>
+                                            <a href="service/oneway-taxi.html"
+                                                >OneWay Taxi</a
+                                            >
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-2 col-6">
+                            <div class="widget widget_nav_menu footer-widget">
+                                <h3 class="widget_title">Our Policy</h3>
+                                <div class="menu-all-pages-container">
+                                    <ul class="menu">
+                                        <li>
+                                            <a href="terms-of-use.html"
+                                                >Terms of Use</a
+                                            >
+                                        </li>
+                                        <li>
+                                            <a href="privacy-policy.html"
+                                                >Privacy Policy</a
+                                            >
+                                        </li>
+                                        <li>
+                                            <a href="refund-policy.html"
+                                                >Refund Policy</a
+                                            >
+                                        </li>
+                                        <li>
+                                            <a href="booking-policy.html"
+                                                >Booking Policy</a
+                                            >
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-2 col-6">
+                            <div class="widget widget_nav_menu footer-widget">
+                                <h3 class="widget_title">Contact Us</h3>
+                                <div
+                                    class="menu-all-pages-container footer-other-address"
+                                >
+                                    <span>Address:-</span>
+                                    <p>
+                                        40, Ashok Vihar Phase-3 Ext.
+                                        Gurgaon-122001
+                                    </p>
+                                    <p>
+                                        <a href="tel:8058602516">8058602516</a>
+                                        <a href="tel:8619144832">8619144832</a>
+                                    </p>
+                                    <p>
+                                        <a href="mailto:info@chooseataxi.in"
+                                            >info@chooseataxi.in</a
+                                        >
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright-wrap">
+                <div class="container">
+                    <p class="copyright-text">
+                        © 2023 <a href="index.html">Choose A Taxi</a>. All
+                        Rights Reserved.
+                    </p>
+                </div>
+            </div>
+        </footer>
+
+        <a href="#" class="scrollToTop scroll-btn">
+            <i class="far fa-arrow-up"></i>
+        </a>
+
+        <a
+            href="http://api.whatsapp.com/send?phone=918058602516&amp;text"
+            class="whatsapp-fixed"
+            target="_blank"
+        >
+            <img src="{{ asset('www') }}/img/whatsapp-icon.png" class="contact-whatsapp" />
+        </a>
+
+        <a href="tel:8058602516" target="_blank" class="whatsapp-fixed-fixed">
+            <img src="{{ asset('www') }}/img/call-icon.png" class="contact-call" />
+        </a>
+
+        <!--<script src="https://chooseataxi.in/{{ asset('www') }}/js/vendor/jquery-3.6.0.min.js"></script>-->
+        <script src="{{ asset('www') }}/js/app.min.js"></script>
+        <script src="{{ asset('www') }}/js/particles-config.js"></script>
+        <script src="{{ asset('www') }}/js/jquery-ui.js"></script>
+        <script src="{{ asset('www') }}/js/jquery.timepicker.min.js"></script>
+        <script
+            defer
+            src="https://maps.googleapis.com/maps/api/js?libraries=places&amp;language=en&amp;key=AIzaSyACGDIRIIq0jOBQNxeTav7lvRc7s1G6G3Q"
+            type="text/javascript"
+        ></script>
+        <script
+            async
+            src="../pagead2.googlesyndication.com/pagead/js/f.txt"
+        ></script>
+        <ins
+            class="adsbygoogle"
+            style="display: block"
+            data-ad-client="ca-pub-4041533629194916"
+            data-ad-slot="2215737180"
+            data-ad-format="auto"
+        ></ins>
+        <script>
+            (adsbygoogle = window.adsbygoogle || []).push({});
+        </script>
+        <script src="{{ asset('www') }}/js/main.js"></script>
+
+        <script>
+            $(function () {
+                $(
+                    "#datepicker,#datepicker1,#datepicker2,#datepicker3,#datepicker4,#datepicker5"
+                ).datepicker({
+                    dateFormat: "dd-mm-yy",
+                    minDate: 0,
+                });
+            });
+
+            // $(document).ready(function() {
+            //   $('#datepicker2').datepicker({
+            //     dateFormat: 'dd-mm-yy',
+            //     onSelect: function(dateText, inst) {
+            //       var startDate = new Date(dateText);
+            //       $('#datepicker3').datepicker('option', 'minDate', startDate);
+            //       $('#datepicker3').prop('disabled', false);
+            //     }
+            //   });
+
+            //   $('#datepicker3').datepicker({
+            //     dateFormat: 'dd-mm-yy'
+            //   });
+            // });
+
+            var dt = new Date();
+
+            var time = dt.getHours() + ":" + dt.getMinutes();
+            var time2 = dt.getHours() + 2;
+            var minut2 = dt.getMinutes();
+            if (minut2 > 29) {
+                var current = time2 + ":" + "30";
+            } else {
+                var current = time2 + ":" + "00";
+            }
+
+            $("input.timepicker").timepicker({
+                // minTime: current,
+                startTime: current,
+            });
+        </script>
+    </body>
+
+    <!-- Mirrored from chooseataxi.in/ by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 20 Dec 2023 05:59:45 GMT -->
+</html>
+<script>
+    // $('a').attr('href','#');
+    // $('form').attr('action','#');
+</script>

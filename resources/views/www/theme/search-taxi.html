@@ -1,0 +1,1194 @@
+
+<!doctype html>
+<html class="no-js" lang="en">
+<head>
+    <title>Choose A Taxi</title>    <meta name="viewport" content="width=device-width,initial-scale=1,shrink-to-fit=no">
+<meta name="theme-color" content="#ffffff">
+<link rel="preconnect" href="https://fonts.googleapis.com/">
+<link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Radio+Canada:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://chooseataxi.in/{{ asset('www') }}/css/app.min.css">
+<link rel="stylesheet" href="https://chooseataxi.in/{{ asset('www') }}/css/fontawesome.min.css">
+<link rel="stylesheet" href="https://chooseataxi.in/{{ asset('www') }}/css/jquery-ui.css">
+<link rel="stylesheet" href="https://chooseataxi.in/{{ asset('www') }}/css/jquery.timepicker.min.css">
+<link rel="stylesheet" href="https://chooseataxi.in/{{ asset('www') }}/css/style.css">
+<link rel="icon" href="https://chooseataxi.in/{{ asset('www') }}/images/logo/1699531332choose-logo.png">
+
+<script src="https://chooseataxi.in/{{ asset('www') }}/js/vendor/jquery-3.6.0.min.js"></script></head>
+<body class="theme-red">
+
+   
+      <div class="as-menu-wrapper">
+         <div class="as-menu-area text-center">
+            <button class="as-menu-toggle"><i class="fal fa-times"></i></button>
+            <div class="mobile-logo"><a href="https://chooseataxi.in/"><img src="https://chooseataxi.in/{{ asset('www') }}/images/logo/1699531332choose-logo.png" alt="Choose A Taxi"></a></div>
+            <div class="as-mobile-menu">
+               <ul>
+                  <li>
+                     <a href="https://chooseataxi.in/">Home</a>
+                  </li>
+                  <li><a href="https://chooseataxi.in/about-us">About Us</a></li>
+                  <li class="menu-item-has-children">
+                     <a href="https://chooseataxi.in/services">Services</a>
+                     <ul class="sub-menu">
+                                                <li><a href="https://chooseataxi.in/service/city-rental">City Rental</a></li>
+                                                <li><a href="https://chooseataxi.in/service/oneway-taxi">OneWay Taxi</a></li>
+                                             </ul>
+                  </li>
+                  <li>
+                     <a href="https://chooseataxi.in/blogs">Blogs</a>
+                  </li>
+                  <li class="menu-item-has-children">
+                     <a href="https://chooseataxi.in/taxis">Taxis</a>
+                     <ul class="sub-menu">
+                                                <li><a href="https://chooseataxi.in/taxi/swift-dzire--equivalent">Swift Dzire & Equivalent</a></li>
+                                             </ul>
+                  </li>
+                  <li><a href="https://chooseataxi.in/contact-us">Contact Us</a></li>
+               </ul>
+            </div>
+         </div>
+      </div>
+      <div class="popup-search-box d-none d-lg-block">
+         <button class="searchClose"><i class="fal fa-times"></i></button>
+         <form action="#"><input type="text" placeholder="What are you looking for"> <button type="submit"><i class="fal fa-search"></i></button></form>
+      </div>
+
+      <div class="sidemenu-wrapper d-none d-lg-block">
+         <div class="sidemenu-content bg-title">
+            <button class="closeButton sideMenuCls"><i class="far fa-times"></i></button>
+            <div class="widget footer-widget">
+               <h3 class="widget_title">About Choose A Taxi</h3>
+               <div class="as-widget-about">
+                  <p class="footer-text"><p>"Choose A Taxi" stands out as a premier transportation service committed to providing an unparalleled travel experience. Boasting a diverse fleet of meticulously maintained vehicles, the service caters to various preferences, from sleek sedans to spacious SUVs. What truly sets "Choose A Taxi" apart is its team of professional chauffeurs. Beyond their driving expertise, these individuals are trained to prioritize customer service, ensuring a warm greeting and a helpful attitude throughout your</p>
+                  <a href="https://chooseataxi.in/contact-us" class="as-btn style3 style-skew">
+                     <span class="btn-text">Contact Us</span>
+                  </a>
+               </div>
+            </div>
+
+         </div>
+      </div>
+
+      <header class="as-header header-layout6">
+         <div class="header-top">
+            <div class="container">
+               <div class="row justify-content-center justify-content-md-between align-items-center gy-2">
+                  <div class="col-md-5 d-none d-md-block">
+                     <div class="header-links">
+                        <p class="text-white">
+                           <marquee>
+                              <b>Taxi Booking Platform for all over india!</b>
+                           </marquee>
+                        </p>
+                     </div>
+                  </div>
+                  <div class="col-auto">
+                     <div class="header-social">
+                        <span class="social-title">Follow Us:</span> 
+                        <a href="#" target="_blank"><i class="fab fa-facebook-f"></i></a> 
+                        <a href="#" target="_blank"><i class="fab fa-twitter"></i></a> 
+                        <a href="#" target="_blank"><i class="fab fa-linkedin-in"></i></a> 
+                        <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+         <div class="container">
+            <div class="menu-top">
+               <div class="row align-items-center justify-content-between">
+                  <div class="col-sm-auto">
+                     <div class="header-logo"><a href="https://chooseataxi.in/"><img src="https://chooseataxi.in/{{ asset('www') }}/images/logo/1699531332choose-logo.png" alt="Choose A Taxi"></a></div>
+                  </div>
+                  <div class="col-auto ms-auto d-none d-lg-block">
+                     <div class="info-card-wrap">
+                        <div class="info-card">
+                           <div class="info-card_icon"><i class="fal fa-envelope"></i></div>
+                           <div class="info-card_content">
+                              <p class="info-card_text">Email Adress:</p>
+                              <a href="mailto:info@chooseataxi.in" class="info-card_link">info@chooseataxi.in</a>
+                           </div>
+                        </div>
+                        <div class="info-card">
+                           <div class="info-card_icon"><i class="fal fa-phone"></i></div>
+                           <div class="info-card_content">
+                              <p class="info-card_text">Phone Number:</p>
+                              <a href="tel:8058602516" class="info-card_link">8058602516</a>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+                  <div class="col-auto ml-20 d-none d-sm-block">
+                     <div class="header-button"><a href="https://chooseataxi.in/contact-us" class="as-btn">BOOK A TAXI</a></div>
+                  </div>
+               </div>
+            </div>
+         </div>
+         <div class="sticky-wrapper">
+            <div class="sticky-active">
+               <div class="menu-area">
+                  <div class="container">
+                     <div class="row justify-content-between align-items-center">
+                        <div class="col-auto">
+                           <nav class="main-menu d-none d-lg-block">
+                              <ul>
+                                 <li>
+                                    <a href="https://chooseataxi.in/">Home</a>
+                                 </li>
+                                 <li><a href="https://chooseataxi.in/about-us">About Us</a></li>
+                                 <li class="menu-item-has-children">
+                                    <a href="https://chooseataxi.in/services">Services</a>
+                                    <ul class="sub-menu">
+                                                                              <li><a href="https://chooseataxi.in/service/city-rental">City Rental</a></li>
+                                                                              <li><a href="https://chooseataxi.in/service/oneway-taxi">OneWay Taxi</a></li>
+                                                                           </ul>
+                                 </li>
+                                 <li>
+                                    <a href="https://chooseataxi.in/blogs">Blogs</a>
+                                 </li>
+                                 <li class="menu-item-has-children">
+                                    <a href="https://chooseataxi.in/taxis">Taxis</a>
+                                    <ul class="sub-menu">
+                                                                              <li><a href="https://chooseataxi.in/taxi/swift-dzire--equivalent">Swift Dzire & Equivalent</a></li>
+                                                                           </ul>
+                                 </li>
+                                 <li><a href="https://chooseataxi.in/contact-us">Contact Us</a></li>
+                              </ul>
+                           </nav>
+                           <button class="as-menu-toggle d-inline-block d-lg-none"><i class="far fa-bars"></i></button>
+                        </div>
+                        <!-- <div class="col-auto">
+                           <div class="header-button">
+                              <a href="#" class="icon-btn sideMenuToggler">
+                                 <i class="far fa-bars"></i>
+                              </a>
+                           </div>
+                        </div> -->
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </header>
+      
+  		
+
+<!--DISTANCE CALCULATION-->
+
+
+</p>
+
+<section class="search-modify-page mt-5 mb-3">
+   <div class="container">
+     <div class="row">
+       <div class="col-md-12">
+          <div class="trip-outer">
+            <!--Banner Tab Content Start-->
+            <div class="tab-content">
+                
+              <div class="modification_design">
+                    <div class="row">
+                        <div class="col-md-4">
+                            <div class="destination_box">
+                                <p class="mb-0">
+                                    <b><i class="fa-solid fa-taxi"></i> Search Package For One Way Trip</b></p>
+                                Delhi airport, Airport, New Delhi, Delhi, India                                <i class="fa-solid fa-right-long"></i>
+                                Agra Cantt Railway Station, Agra Cantt, Idgah Colony, Agra, Uttar Pradesh, India                            </div>
+                        </div>
+                        <div class="col-md-2">
+                            <div class="destination_box">
+                                <p class="mb-0">
+                                    <b><i class="fa-regular fa-calendar-days"></i> Pickup Date</b></p>
+                                28-12-2023                            </div>
+                        </div>
+                                                <div class="col-md-2">
+                            <div class="destination_box">
+                                <p class="mb-0">
+                                    <b><i class="fa-regular fa-calendar-days"></i> Pickup Time</b>
+                                </p>
+                                04:00 PM                            </div>
+                        </div>
+                        <div class="col-md-2">
+                            <div class="destination_box">
+                                <p class="mb-0">
+                                    <b><i class="fa-solid fa-timer"></i> Duration</b></p>
+                                1                            </div>
+                        </div>
+                        <div class="col-md-2">
+                            <a href="#" class="as-btn small-btn m-auto d-block show-modification-bar" style="color:#fff !important;">Modify <i class="fa fa-arrow-circle-right" aria-hidden="true"></i></a>
+                        </div>
+                    </div>
+                </div>
+              
+              <div class="hidden_search_bar">
+              
+                  <!--<h6 class="mt-2 text-center">Search Cabs for One Way Trip</h6>-->
+                  
+                  <div class="tab-pane active" id="two">
+                    <form method="POST" class="trip-type-frm" action="search-taxi.php">
+                      <div class="row mt-3">
+                        <div class="col-md-3 mb-3">
+                          <!--<input type="text" class="form-control pac-target-input" name="pickup" placeholder="Pickup From" required="" id="from_places" autocomplete="off">-->
+                          <label>From</label>
+                          <input type="text" name="pickup" placeholder="From" class="form-control" required="" id="from_places1" value="Delhi airport, Airport, New Delhi, Delhi, India">
+                        <input id="origin1" type="hidden" name="origin" value="Delhi airport, Airport, New Delhi, Delhi, India" required/>
+                        </div>
+                                                <div class="col-md-3 mb-3">
+                          <label>To</label>
+                          <input type="text" class="form-control pac-target-input" name="drop" placeholder="To" required="" id="to_places" autocomplete="off" value="Agra Cantt Railway Station, Agra Cantt, Idgah Colony, Agra, Uttar Pradesh, India">
+                          <input id="destination" type="hidden" name="destination" required="" value="Agra Cantt Railway Station, Agra Cantt, Idgah Colony, Agra, Uttar Pradesh, India">
+                        </div>
+                                                
+                                                <input type="hidden" class="form-control" name="distance" id="distance" placeholder="Distance in Km.." min="250" pattern="[0-9]+([\.,][0-9]+)?" required="" value="250">
+                                                
+                            
+                        <div class="col-md-2 mb-3">
+                          <label>Pickup Date</label>
+                          <input type="text" id="datepicker2" class="form-control" name="pickup_date" placeholder="Pickup Date" required="" value="28-12-2023">
+                        </div>
+                                                <div class="col-md-2 mb-3">
+                          <label>Pickup Time</label>
+                          <input type="text" name="pickup_time" class="form-control timepicker" placeholder="Pickup Time" value="04:00 PM">
+                        </div>
+                        
+                        <div class="col-md-12 mb-3">
+                            <input type="hidden" name="one_way" value="one_way">
+                          <button type="submit" name="search-btn" class="as-btn small-btn m-auto d-block" style="color:#fff !important;">Modify Search <i class="fa fa-arrow-circle-right" aria-hidden="true"></i></button>  
+                        </div>
+                      </div>
+                    </form>
+                  </div>
+              </div>
+
+            </div>
+            <!--Banner Tab Content End-->
+        </div>
+     </div>
+
+     </div>
+   </div>
+ </section>
+
+<!-- SEARCH TAXI SECTION -->
+  <section class="search-taxi-inline">
+      <div class="container">
+          <div class="row">
+              <div class="col-md-9">
+                  
+                    <div class="row">
+                        
+                        <div class="total_distance_show">
+                            <h4 class="mb-0">Approx Distance 250km.</h4>
+                        </div>
+                        
+                    	              <div class="border cab_inline_list">
+                    <div class="row">
+                 
+    					<div class="col-md-3 col-sm-6">
+    					    <img src="https://chooseataxi.in/{{ asset('www') }}/images/168034492616430152150e0da2818b70f0eed5f478bd4a893b13.png" alt="Swift Dzire & Equivalent" class="img-fluid">
+    					</div>
+						<div class="col-md-3 col-sm-6">
+							<div class="cab_list1 pt-3">
+								<h6 class="mb-0">
+								    Swift Dzire & Equivalent								    <i class="fa-solid fa-circle-info" data-bs-toggle="tooltip" title="Suzuki Swift Dzire"></i>
+								</h6>
+							</div>
+							<p class="facility">
+							    <i class="fa-regular fa-indian-rupee-sign"></i>
+							    12 Per Km.
+							</p>
+                            <a href="javascript:void(0)" class="label my-small-btn fare_details" id="fare_details3">Fare Details</a>
+						</div>
+						<div class="col-md-3 col-sm-6">
+						    <p class="mt-md-3">
+						        <i class="fa-sharp fa-solid fa-person-seat-reclined"></i>
+						        <span class="distance">Seats  4+1</span> <br>
+						        
+						        <i class="fa-sharp fa-solid fa-taxi"></i> 
+						        Sedan						    </p>
+						</div>
+						
+						<div class="col-md-3 col-sm-6">
+    						<div class="cab_list_price_2">				 
+    						    <h5>₹3150 <del style="color:red">₹3938</del></h5>
+    							<form method="post" action="booking.php">
+                                    <!--<p style="display:none">One Way Trip</p>-->
+                                    <input type="hidden" name="one_way" value="one_way">  
+                                    <input type="hidden" name="one_way_original" value="One Way Trip">  
+                                    
+                                   	<button type="submit" name="book_btn" class="as-btn p-3">Book Now</button>
+                                    
+                                    <input type="hidden" name="pickup" value="Delhi airport, Airport, New Delhi, Delhi, India">
+                					<input type="hidden" name="drop" value="Agra Cantt Railway Station, Agra Cantt, Idgah Colony, Agra, Uttar Pradesh, India">
+                					<input type="hidden" name="distance" value="250">
+                					<input type="hidden" name="phone" value="8359995767">
+                					<input type="hidden" name="pickup_date" value="28-12-2023">
+                					<input type="hidden" name="drop_date" value="">
+                					<input type="hidden" name="pickup_time" value="04:00 PM">
+                					<input type="hidden" name="price" value="12">
+                					<input type="hidden" name="del_price" value="15">
+                					<input type="hidden" name="driver" value="">
+                					<input type="hidden" name="basic_fare" value="3000">
+                					                					<input type="hidden" name="total" value="3150">
+                					                					<input type="hidden" name="del_total" value="3938">
+                					<input type="hidden" name="taxi_id" value="3">
+        							<input type="hidden" name="days_count" value="1">
+        							<input type="hidden" name="gst_amount" value="150">
+        							<input type="hidden" name="booking_id" value="">
+        							<input type="hidden" name="extra_price" value="10.50">
+        							<input type="hidden" name="extra_hours" value="">
+    						    </form>
+    						</div>    								
+    					</div>
+    					
+    					<div class="col-md-12 mt-3">
+    					    <div class="fare_details_box" id="fare_details_box3">
+    					         <!-- Nav pills -->
+                                  <ul class="nav nav-pills mb-3" role="tablist">
+                                     <li class="nav-item">
+                            <a class="nav-link active" data-bs-toggle="tab" href="#inclusions3">Inclusions</a>
+                          </li>
+                          <li class="nav-item">
+                            <a class="nav-link" data-bs-toggle="tab" href="#exclusion3">Exclusion</a>
+                          </li>
+                          <!--<li class="nav-item">-->
+                          <!--  <a class="nav-link" data-bs-toggle="tab" href="#facilities3">Facilities</a>-->
+                          <!--</li>-->
+                          <li class="nav-item">
+                            <a class="nav-link" data-bs-toggle="tab" href="#terms3">Terms & Conditions</a>
+                          </li>
+                                  </ul>
+                                
+                                  <!-- Tab panes -->
+                                 <div class="tab-content">
+                          <div class="tab-pane container active" id="inclusions3">
+                              <ul class="list-inline booking-taxi-details">
+                                  <li class="list-inline-item">
+                                      <i class="fas fa-gas-pump"></i> 
+                                      Base Fare and Fuel Charges
+                                  </li>
+                                                                      <li class="list-inline-item">
+                                      <i class="fas fa-money-check"></i>
+                                      Driver Allowance
+                                  </li>
+                                                                    <li class="list-inline-item">
+                                      <i class="fas fa-scroll"></i>
+                                      State Tax & Toll
+                                  </li>
+                                                                    <li class="list-inline-item">
+                                      <i class="fas fa-pager"></i>
+                                      GST (5%)
+                                  </li>
+                              </ul>
+                          </div>
+                          <div class="tab-pane container fade" id="exclusion3">
+                                <ul class="list-inline booking-taxi-details">
+                                    
+                                  <li class="list-inline-item">
+                                      <i class="fas fa-rupee-sign"></i>
+                                      Extra Pay : 10.50                                  </li>
+                                  
+                                                                  <li class="list-inline-item">
+                                      <i class="fas fa-rupee-sign"></i>
+                                      Pay Extra after 250 km
+                                  </li>
+                                  <li class="list-inline-item">
+                                      <i class="fas fa-map-marker-alt"></i>
+                                      Multiple pickups/drops
+                                  </li>
+                                  <li class="list-inline-item">
+                                      <i class="fas fa-parking"></i>
+                                      Parking
+                                  </li>
+                                  
+                                                                    
+                                                                                                
+                                  
+                              </ul>   
+                          </div>
+                          <div class="tab-pane container fade" id="facilities3">
+                            
+                                <ul class="list-inline booking-taxi-details">
+                                  <li class="list-inline-item">
+                                      <i class="fas fa-taxi"></i>
+                                       Seaters
+                                  </li>
+                                  <li class="list-inline-item">
+                                      <i class="fas fa-taxi"></i>
+                                                                        </li>
+                                  <li class="list-inline-item">
+                                      <i class="fab fa-keybase"></i>
+                                                                        </li>
+                                  <li class="list-inline-item">
+                                      <i class="fab fa-keybase"></i>
+                                                                        </li>
+                                  <li class="list-inline-item">
+                                      <i class="fas fa-car-side"></i>
+                                                                        </li>
+                              </ul>
+                          </div>
+                          <div class="tab-pane container fade" id="terms3">
+                                                        <ul>
+                                <li>Your Trip has a KM limit. If your usage exceeds this limit, you will be charged for the excess KM used.</li>
+                                <li>We promote cleaner fuel and thus your cab can be a CNG vehicle. The driver may need to fill CNG once or more during your trip. Please cooperate with the driver.</li>
+                                <li>For driving between 09:45 PM to 06:00 AM on any of the nights, an additional allowance will be applicable and is to be paid to the driver.</li>
+                                <li>Your trip includes one pick up in Pick-up city and one drop to destination city. It does not include within city travel.</li>
+                                <li>If your Trip has Hill climbs, cab AC may be switched off during such climbs.</li>
+                            </ul>
+                                                      </div>
+                          
+                        </div>
+                                  
+    					    </div>
+    					</div>
+    					
+    				</div>
+    			  </div>
+    			  
+    			  <script>
+                    $('#fare_details3').click(function() {
+                        $('#fare_details_box3').slideToggle();
+                    });
+    			  </script>
+    			  
+    			 	              <div class="border cab_inline_list">
+                    <div class="row">
+                 
+    					<div class="col-md-3 col-sm-6">
+    					    <img src="https://chooseataxi.in/{{ asset('www') }}/images/1691051152etios-1.png" alt="Toyota Etios" class="img-fluid">
+    					</div>
+						<div class="col-md-3 col-sm-6">
+							<div class="cab_list1 pt-3">
+								<h6 class="mb-0">
+								    Toyota Etios								    <i class="fa-solid fa-circle-info" data-bs-toggle="tooltip" title=""></i>
+								</h6>
+							</div>
+							<p class="facility">
+							    <i class="fa-regular fa-indian-rupee-sign"></i>
+							    12 Per Km.
+							</p>
+                            <a href="javascript:void(0)" class="label my-small-btn fare_details" id="fare_details5">Fare Details</a>
+						</div>
+						<div class="col-md-3 col-sm-6">
+						    <p class="mt-md-3">
+						        <i class="fa-sharp fa-solid fa-person-seat-reclined"></i>
+						        <span class="distance">Seats  4+1</span> <br>
+						        
+						        <i class="fa-sharp fa-solid fa-taxi"></i> 
+						        Sedan						    </p>
+						</div>
+						
+						<div class="col-md-3 col-sm-6">
+    						<div class="cab_list_price_2">				 
+    						    <h5>₹3150 <del style="color:red">₹3150</del></h5>
+    							<form method="post" action="booking.php">
+                                    <!--<p style="display:none">One Way Trip</p>-->
+                                    <input type="hidden" name="one_way" value="one_way">  
+                                    <input type="hidden" name="one_way_original" value="One Way Trip">  
+                                    
+                                   	<button type="submit" name="book_btn" class="as-btn p-3">Book Now</button>
+                                    
+                                    <input type="hidden" name="pickup" value="Delhi airport, Airport, New Delhi, Delhi, India">
+                					<input type="hidden" name="drop" value="Agra Cantt Railway Station, Agra Cantt, Idgah Colony, Agra, Uttar Pradesh, India">
+                					<input type="hidden" name="distance" value="250">
+                					<input type="hidden" name="phone" value="8359995767">
+                					<input type="hidden" name="pickup_date" value="28-12-2023">
+                					<input type="hidden" name="drop_date" value="">
+                					<input type="hidden" name="pickup_time" value="04:00 PM">
+                					<input type="hidden" name="price" value="12">
+                					<input type="hidden" name="del_price" value="12">
+                					<input type="hidden" name="driver" value="">
+                					<input type="hidden" name="basic_fare" value="3000">
+                					                					<input type="hidden" name="total" value="3150">
+                					                					<input type="hidden" name="del_total" value="3150">
+                					<input type="hidden" name="taxi_id" value="5">
+        							<input type="hidden" name="days_count" value="1">
+        							<input type="hidden" name="gst_amount" value="150">
+        							<input type="hidden" name="booking_id" value="">
+        							<input type="hidden" name="extra_price" value="">
+        							<input type="hidden" name="extra_hours" value="">
+    						    </form>
+    						</div>    								
+    					</div>
+    					
+    					<div class="col-md-12 mt-3">
+    					    <div class="fare_details_box" id="fare_details_box5">
+    					         <!-- Nav pills -->
+                                  <ul class="nav nav-pills mb-3" role="tablist">
+                                     <li class="nav-item">
+                            <a class="nav-link active" data-bs-toggle="tab" href="#inclusions5">Inclusions</a>
+                          </li>
+                          <li class="nav-item">
+                            <a class="nav-link" data-bs-toggle="tab" href="#exclusion5">Exclusion</a>
+                          </li>
+                          <!--<li class="nav-item">-->
+                          <!--  <a class="nav-link" data-bs-toggle="tab" href="#facilities5">Facilities</a>-->
+                          <!--</li>-->
+                          <li class="nav-item">
+                            <a class="nav-link" data-bs-toggle="tab" href="#terms5">Terms & Conditions</a>
+                          </li>
+                                  </ul>
+                                
+                                  <!-- Tab panes -->
+                                 <div class="tab-content">
+                          <div class="tab-pane container active" id="inclusions5">
+                              <ul class="list-inline booking-taxi-details">
+                                  <li class="list-inline-item">
+                                      <i class="fas fa-gas-pump"></i> 
+                                      Base Fare and Fuel Charges
+                                  </li>
+                                                                      <li class="list-inline-item">
+                                      <i class="fas fa-money-check"></i>
+                                      Driver Allowance
+                                  </li>
+                                                                    <li class="list-inline-item">
+                                      <i class="fas fa-scroll"></i>
+                                      State Tax & Toll
+                                  </li>
+                                                                    <li class="list-inline-item">
+                                      <i class="fas fa-pager"></i>
+                                      GST (5%)
+                                  </li>
+                              </ul>
+                          </div>
+                          <div class="tab-pane container fade" id="exclusion5">
+                                <ul class="list-inline booking-taxi-details">
+                                    
+                                  <li class="list-inline-item">
+                                      <i class="fas fa-rupee-sign"></i>
+                                      Extra Pay :                                   </li>
+                                  
+                                                                  <li class="list-inline-item">
+                                      <i class="fas fa-rupee-sign"></i>
+                                      Pay Extra after 250 km
+                                  </li>
+                                  <li class="list-inline-item">
+                                      <i class="fas fa-map-marker-alt"></i>
+                                      Multiple pickups/drops
+                                  </li>
+                                  <li class="list-inline-item">
+                                      <i class="fas fa-parking"></i>
+                                      Parking
+                                  </li>
+                                  
+                                                                    
+                                                                                                
+                                  
+                              </ul>   
+                          </div>
+                          <div class="tab-pane container fade" id="facilities5">
+                            
+                                <ul class="list-inline booking-taxi-details">
+                                  <li class="list-inline-item">
+                                      <i class="fas fa-taxi"></i>
+                                       Seaters
+                                  </li>
+                                  <li class="list-inline-item">
+                                      <i class="fas fa-taxi"></i>
+                                                                        </li>
+                                  <li class="list-inline-item">
+                                      <i class="fab fa-keybase"></i>
+                                                                        </li>
+                                  <li class="list-inline-item">
+                                      <i class="fab fa-keybase"></i>
+                                                                        </li>
+                                  <li class="list-inline-item">
+                                      <i class="fas fa-car-side"></i>
+                                                                        </li>
+                              </ul>
+                          </div>
+                          <div class="tab-pane container fade" id="terms5">
+                                                        <ul>
+                                <li>Your Trip has a KM limit. If your usage exceeds this limit, you will be charged for the excess KM used.</li>
+                                <li>We promote cleaner fuel and thus your cab can be a CNG vehicle. The driver may need to fill CNG once or more during your trip. Please cooperate with the driver.</li>
+                                <li>For driving between 09:45 PM to 06:00 AM on any of the nights, an additional allowance will be applicable and is to be paid to the driver.</li>
+                                <li>Your trip includes one pick up in Pick-up city and one drop to destination city. It does not include within city travel.</li>
+                                <li>If your Trip has Hill climbs, cab AC may be switched off during such climbs.</li>
+                            </ul>
+                                                      </div>
+                          
+                        </div>
+                                  
+    					    </div>
+    					</div>
+    					
+    				</div>
+    			  </div>
+    			  
+    			  <script>
+                    $('#fare_details5').click(function() {
+                        $('#fare_details_box5').slideToggle();
+                    });
+    			  </script>
+    			  
+    			 	              <div class="border cab_inline_list">
+                    <div class="row">
+                 
+    					<div class="col-md-3 col-sm-6">
+    					    <img src="https://chooseataxi.in/{{ asset('www') }}/images/1702993599Daco_5224430.png" alt="Ertiga / Innova & Equivalent" class="img-fluid">
+    					</div>
+						<div class="col-md-3 col-sm-6">
+							<div class="cab_list1 pt-3">
+								<h6 class="mb-0">
+								    Ertiga / Innova & Equivalent								    <i class="fa-solid fa-circle-info" data-bs-toggle="tooltip" title=""></i>
+								</h6>
+							</div>
+							<p class="facility">
+							    <i class="fa-regular fa-indian-rupee-sign"></i>
+							    15 Per Km.
+							</p>
+                            <a href="javascript:void(0)" class="label my-small-btn fare_details" id="fare_details6">Fare Details</a>
+						</div>
+						<div class="col-md-3 col-sm-6">
+						    <p class="mt-md-3">
+						        <i class="fa-sharp fa-solid fa-person-seat-reclined"></i>
+						        <span class="distance">Seats  6+1</span> <br>
+						        
+						        <i class="fa-sharp fa-solid fa-taxi"></i> 
+						        SUV						    </p>
+						</div>
+						
+						<div class="col-md-3 col-sm-6">
+    						<div class="cab_list_price_2">				 
+    						    <h5>₹3938 <del style="color:red">₹4725</del></h5>
+    							<form method="post" action="booking.php">
+                                    <!--<p style="display:none">One Way Trip</p>-->
+                                    <input type="hidden" name="one_way" value="one_way">  
+                                    <input type="hidden" name="one_way_original" value="One Way Trip">  
+                                    
+                                   	<button type="submit" name="book_btn" class="as-btn p-3">Book Now</button>
+                                    
+                                    <input type="hidden" name="pickup" value="Delhi airport, Airport, New Delhi, Delhi, India">
+                					<input type="hidden" name="drop" value="Agra Cantt Railway Station, Agra Cantt, Idgah Colony, Agra, Uttar Pradesh, India">
+                					<input type="hidden" name="distance" value="250">
+                					<input type="hidden" name="phone" value="8359995767">
+                					<input type="hidden" name="pickup_date" value="28-12-2023">
+                					<input type="hidden" name="drop_date" value="">
+                					<input type="hidden" name="pickup_time" value="04:00 PM">
+                					<input type="hidden" name="price" value="15">
+                					<input type="hidden" name="del_price" value="18">
+                					<input type="hidden" name="driver" value="">
+                					<input type="hidden" name="basic_fare" value="3750">
+                					                					<input type="hidden" name="total" value="3938">
+                					                					<input type="hidden" name="del_total" value="4725">
+                					<input type="hidden" name="taxi_id" value="6">
+        							<input type="hidden" name="days_count" value="1">
+        							<input type="hidden" name="gst_amount" value="188">
+        							<input type="hidden" name="booking_id" value="">
+        							<input type="hidden" name="extra_price" value="">
+        							<input type="hidden" name="extra_hours" value="">
+    						    </form>
+    						</div>    								
+    					</div>
+    					
+    					<div class="col-md-12 mt-3">
+    					    <div class="fare_details_box" id="fare_details_box6">
+    					         <!-- Nav pills -->
+                                  <ul class="nav nav-pills mb-3" role="tablist">
+                                     <li class="nav-item">
+                            <a class="nav-link active" data-bs-toggle="tab" href="#inclusions6">Inclusions</a>
+                          </li>
+                          <li class="nav-item">
+                            <a class="nav-link" data-bs-toggle="tab" href="#exclusion6">Exclusion</a>
+                          </li>
+                          <!--<li class="nav-item">-->
+                          <!--  <a class="nav-link" data-bs-toggle="tab" href="#facilities6">Facilities</a>-->
+                          <!--</li>-->
+                          <li class="nav-item">
+                            <a class="nav-link" data-bs-toggle="tab" href="#terms6">Terms & Conditions</a>
+                          </li>
+                                  </ul>
+                                
+                                  <!-- Tab panes -->
+                                 <div class="tab-content">
+                          <div class="tab-pane container active" id="inclusions6">
+                              <ul class="list-inline booking-taxi-details">
+                                  <li class="list-inline-item">
+                                      <i class="fas fa-gas-pump"></i> 
+                                      Base Fare and Fuel Charges
+                                  </li>
+                                                                      <li class="list-inline-item">
+                                      <i class="fas fa-money-check"></i>
+                                      Driver Allowance
+                                  </li>
+                                                                    <li class="list-inline-item">
+                                      <i class="fas fa-scroll"></i>
+                                      State Tax & Toll
+                                  </li>
+                                                                    <li class="list-inline-item">
+                                      <i class="fas fa-pager"></i>
+                                      GST (5%)
+                                  </li>
+                              </ul>
+                          </div>
+                          <div class="tab-pane container fade" id="exclusion6">
+                                <ul class="list-inline booking-taxi-details">
+                                    
+                                  <li class="list-inline-item">
+                                      <i class="fas fa-rupee-sign"></i>
+                                      Extra Pay :                                   </li>
+                                  
+                                                                  <li class="list-inline-item">
+                                      <i class="fas fa-rupee-sign"></i>
+                                      Pay Extra after 250 km
+                                  </li>
+                                  <li class="list-inline-item">
+                                      <i class="fas fa-map-marker-alt"></i>
+                                      Multiple pickups/drops
+                                  </li>
+                                  <li class="list-inline-item">
+                                      <i class="fas fa-parking"></i>
+                                      Parking
+                                  </li>
+                                  
+                                                                    
+                                                                                                
+                                  
+                              </ul>   
+                          </div>
+                          <div class="tab-pane container fade" id="facilities6">
+                            
+                                <ul class="list-inline booking-taxi-details">
+                                  <li class="list-inline-item">
+                                      <i class="fas fa-taxi"></i>
+                                       Seaters
+                                  </li>
+                                  <li class="list-inline-item">
+                                      <i class="fas fa-taxi"></i>
+                                                                        </li>
+                                  <li class="list-inline-item">
+                                      <i class="fab fa-keybase"></i>
+                                                                        </li>
+                                  <li class="list-inline-item">
+                                      <i class="fab fa-keybase"></i>
+                                                                        </li>
+                                  <li class="list-inline-item">
+                                      <i class="fas fa-car-side"></i>
+                                                                        </li>
+                              </ul>
+                          </div>
+                          <div class="tab-pane container fade" id="terms6">
+                                                        <ul>
+                                <li>Your Trip has a KM limit. If your usage exceeds this limit, you will be charged for the excess KM used.</li>
+                                <li>We promote cleaner fuel and thus your cab can be a CNG vehicle. The driver may need to fill CNG once or more during your trip. Please cooperate with the driver.</li>
+                                <li>For driving between 09:45 PM to 06:00 AM on any of the nights, an additional allowance will be applicable and is to be paid to the driver.</li>
+                                <li>Your trip includes one pick up in Pick-up city and one drop to destination city. It does not include within city travel.</li>
+                                <li>If your Trip has Hill climbs, cab AC may be switched off during such climbs.</li>
+                            </ul>
+                                                      </div>
+                          
+                        </div>
+                                  
+    					    </div>
+    					</div>
+    					
+    				</div>
+    			  </div>
+    			  
+    			  <script>
+                    $('#fare_details6').click(function() {
+                        $('#fare_details_box6').slideToggle();
+                    });
+    			  </script>
+    			  
+    			 	              <div class="border cab_inline_list">
+                    <div class="row">
+                 
+    					<div class="col-md-3 col-sm-6">
+    					    <img src="https://chooseataxi.in/{{ asset('www') }}/images/1691052869innova-crysta.jpeg" alt="Innova Crysta & Equivalent " class="img-fluid">
+    					</div>
+						<div class="col-md-3 col-sm-6">
+							<div class="cab_list1 pt-3">
+								<h6 class="mb-0">
+								    Innova Crysta & Equivalent 								    <i class="fa-solid fa-circle-info" data-bs-toggle="tooltip" title=""></i>
+								</h6>
+							</div>
+							<p class="facility">
+							    <i class="fa-regular fa-indian-rupee-sign"></i>
+							    18 Per Km.
+							</p>
+                            <a href="javascript:void(0)" class="label my-small-btn fare_details" id="fare_details7">Fare Details</a>
+						</div>
+						<div class="col-md-3 col-sm-6">
+						    <p class="mt-md-3">
+						        <i class="fa-sharp fa-solid fa-person-seat-reclined"></i>
+						        <span class="distance">Seats  6+1</span> <br>
+						        
+						        <i class="fa-sharp fa-solid fa-taxi"></i> 
+						        SUV						    </p>
+						</div>
+						
+						<div class="col-md-3 col-sm-6">
+    						<div class="cab_list_price_2">				 
+    						    <h5>₹4725 <del style="color:red">₹7088</del></h5>
+    							<form method="post" action="booking.php">
+                                    <!--<p style="display:none">One Way Trip</p>-->
+                                    <input type="hidden" name="one_way" value="one_way">  
+                                    <input type="hidden" name="one_way_original" value="One Way Trip">  
+                                    
+                                   	<button type="submit" name="book_btn" class="as-btn p-3">Book Now</button>
+                                    
+                                    <input type="hidden" name="pickup" value="Delhi airport, Airport, New Delhi, Delhi, India">
+                					<input type="hidden" name="drop" value="Agra Cantt Railway Station, Agra Cantt, Idgah Colony, Agra, Uttar Pradesh, India">
+                					<input type="hidden" name="distance" value="250">
+                					<input type="hidden" name="phone" value="8359995767">
+                					<input type="hidden" name="pickup_date" value="28-12-2023">
+                					<input type="hidden" name="drop_date" value="">
+                					<input type="hidden" name="pickup_time" value="04:00 PM">
+                					<input type="hidden" name="price" value="18">
+                					<input type="hidden" name="del_price" value="27">
+                					<input type="hidden" name="driver" value="">
+                					<input type="hidden" name="basic_fare" value="4500">
+                					                					<input type="hidden" name="total" value="4725">
+                					                					<input type="hidden" name="del_total" value="7088">
+                					<input type="hidden" name="taxi_id" value="7">
+        							<input type="hidden" name="days_count" value="1">
+        							<input type="hidden" name="gst_amount" value="225">
+        							<input type="hidden" name="booking_id" value="">
+        							<input type="hidden" name="extra_price" value="">
+        							<input type="hidden" name="extra_hours" value="">
+    						    </form>
+    						</div>    								
+    					</div>
+    					
+    					<div class="col-md-12 mt-3">
+    					    <div class="fare_details_box" id="fare_details_box7">
+    					         <!-- Nav pills -->
+                                  <ul class="nav nav-pills mb-3" role="tablist">
+                                     <li class="nav-item">
+                            <a class="nav-link active" data-bs-toggle="tab" href="#inclusions7">Inclusions</a>
+                          </li>
+                          <li class="nav-item">
+                            <a class="nav-link" data-bs-toggle="tab" href="#exclusion7">Exclusion</a>
+                          </li>
+                          <!--<li class="nav-item">-->
+                          <!--  <a class="nav-link" data-bs-toggle="tab" href="#facilities7">Facilities</a>-->
+                          <!--</li>-->
+                          <li class="nav-item">
+                            <a class="nav-link" data-bs-toggle="tab" href="#terms7">Terms & Conditions</a>
+                          </li>
+                                  </ul>
+                                
+                                  <!-- Tab panes -->
+                                 <div class="tab-content">
+                          <div class="tab-pane container active" id="inclusions7">
+                              <ul class="list-inline booking-taxi-details">
+                                  <li class="list-inline-item">
+                                      <i class="fas fa-gas-pump"></i> 
+                                      Base Fare and Fuel Charges
+                                  </li>
+                                                                      <li class="list-inline-item">
+                                      <i class="fas fa-money-check"></i>
+                                      Driver Allowance
+                                  </li>
+                                                                    <li class="list-inline-item">
+                                      <i class="fas fa-scroll"></i>
+                                      State Tax & Toll
+                                  </li>
+                                                                    <li class="list-inline-item">
+                                      <i class="fas fa-pager"></i>
+                                      GST (5%)
+                                  </li>
+                              </ul>
+                          </div>
+                          <div class="tab-pane container fade" id="exclusion7">
+                                <ul class="list-inline booking-taxi-details">
+                                    
+                                  <li class="list-inline-item">
+                                      <i class="fas fa-rupee-sign"></i>
+                                      Extra Pay :                                   </li>
+                                  
+                                                                  <li class="list-inline-item">
+                                      <i class="fas fa-rupee-sign"></i>
+                                      Pay Extra after 250 km
+                                  </li>
+                                  <li class="list-inline-item">
+                                      <i class="fas fa-map-marker-alt"></i>
+                                      Multiple pickups/drops
+                                  </li>
+                                  <li class="list-inline-item">
+                                      <i class="fas fa-parking"></i>
+                                      Parking
+                                  </li>
+                                  
+                                                                    
+                                                                                                
+                                  
+                              </ul>   
+                          </div>
+                          <div class="tab-pane container fade" id="facilities7">
+                            
+                                <ul class="list-inline booking-taxi-details">
+                                  <li class="list-inline-item">
+                                      <i class="fas fa-taxi"></i>
+                                       Seaters
+                                  </li>
+                                  <li class="list-inline-item">
+                                      <i class="fas fa-taxi"></i>
+                                                                        </li>
+                                  <li class="list-inline-item">
+                                      <i class="fab fa-keybase"></i>
+                                                                        </li>
+                                  <li class="list-inline-item">
+                                      <i class="fab fa-keybase"></i>
+                                                                        </li>
+                                  <li class="list-inline-item">
+                                      <i class="fas fa-car-side"></i>
+                                                                        </li>
+                              </ul>
+                          </div>
+                          <div class="tab-pane container fade" id="terms7">
+                                                        <ul>
+                                <li>Your Trip has a KM limit. If your usage exceeds this limit, you will be charged for the excess KM used.</li>
+                                <li>We promote cleaner fuel and thus your cab can be a CNG vehicle. The driver may need to fill CNG once or more during your trip. Please cooperate with the driver.</li>
+                                <li>For driving between 09:45 PM to 06:00 AM on any of the nights, an additional allowance will be applicable and is to be paid to the driver.</li>
+                                <li>Your trip includes one pick up in Pick-up city and one drop to destination city. It does not include within city travel.</li>
+                                <li>If your Trip has Hill climbs, cab AC may be switched off during such climbs.</li>
+                            </ul>
+                                                      </div>
+                          
+                        </div>
+                                  
+    					    </div>
+    					</div>
+    					
+    				</div>
+    			  </div>
+    			  
+    			  <script>
+                    $('#fare_details7').click(function() {
+                        $('#fare_details_box7').slideToggle();
+                    });
+    			  </script>
+    			  
+    			     				
+    				
+                </div>   
+              </div>
+              
+              <div class="col-md-3">
+                  
+                <div class="ast-widgets need-expert-help panel mb-3">
+                   <div class="ast-widget-title">
+                      <h5 class="mb-1">Need Experts Help?</h5>
+                   </div>
+                  <div class="h-help">
+                    <div class="h-help-lbl-a">
+                        We would be happy to help you!
+                    </div>
+                    <a href="tel:8058602516">
+                        <div class="h-help-phone">
+                            <img src="https://chooseataxi.in/{{ asset('www') }}/img/small-call-icon.png" class="img-fluid" alt="call-icon" style="width:25px;margin-top:-5px;" />
+                            8058602516                         </div>
+                    </a>
+                     <a href="mailto:info@chooseataxi.in">
+                         <div class="h-help-email">
+                             <img src="https://chooseataxi.in/{{ asset('www') }}/img/small-mail-icon.png" class="img-fluid" alt="email-icon" style="width:25px;margin-top:-5px;" />
+                             info@chooseataxi.in                          </div>
+                      </div>
+                   </a>
+                </div>
+                <a href="javascript:void(0)" title="">
+                    <img src="https://chooseataxi.in/{{ asset('www') }}/img/taxi-service-page.jpg" class="img-responsive" alt="" title="">
+                </a>
+                  
+              </div>
+              
+          </div>
+      </div>
+  </section>
+  
+
+
+      <div class="z-index-common" data-pos-for=".footer-wrapper" data-sec-pos="bottom-half">
+         <div class="container">
+            <div class="contact-card" data-bg-src="{{ asset('www') }}/img/bg/pattern_bg_3.png">
+               <div class="info-card style3">
+                  <div class="info-card_icon"><i class="fal fa-envelope"></i></div>
+                  <div class="info-card_content">
+                     <p class="info-card_text">Email Address</p>
+                     <a href="mailto:info@chooseataxi.in" class="info-card_link">info@chooseataxi.in</a>
+                  </div>
+               </div>
+               <div class="info-card style3 active">
+                  <div class="info-card_icon"><i class="fal fa-phone"></i></div>
+                  <div class="info-card_content">
+                     <p class="info-card_text">Phone Number</p>
+                     <a href="tel:8058602516" class="info-card_link">8058602516</a>
+                                             <br>
+                        <a href="tel:8619144832" class="info-card_link">8619144832</a>
+                                       </div>
+               </div>
+               <div class="info-card style3">
+                  <div class="info-card_icon"><i class="fal fa-location-dot"></i></div>
+                  <div class="info-card_content">
+                     <p class="info-card_text">Our Address</p>
+                     <a href="javascript:void(0)" class="info-card_link">40, Ashok Vihar Phase-3 Ext. Gurgaon-122001</a>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+
+      <footer class="footer-wrapper footer-layout1">
+         <div class="widget-area">
+            <div class="container">
+               <div class="row justify-content-between">
+                  <div class="col-md-3">
+                     <div class="widget footer-widget">
+                        <h3 class="widget_title">About Choose A Taxi</h3>
+                        <div class="as-widget-about">
+                           <p class="footer-text mb-0">“"Choose A Taxi" stands out as a premier transportation service committed to providing an unparalleled travel experien..”</p>
+                           <a href="https://chooseataxi.in/about-us" class="text-white">Read More</a>
+                           <div class="as-social style2 mt-3">
+                              <a href="#" target="_blank"><i class="fab fa-facebook-f"></i></a> 
+                              <a href="#" target="_blank"><i class="fab fa-twitter"></i></a> 
+                              <a href="#" target="_blank"><i class="fab fa-linkedin-in"></i></a> 
+                              <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+                  <div class="col-md-2">
+                     <div class="widget widget_nav_menu footer-widget">
+                        <h3 class="widget_title">Quick links</h3>
+                        <div class="menu-all-pages-container">
+                           <ul class="menu">
+                              <li><a href="https://chooseataxi.in/about-us">About Us</a></li>
+                              <li><a href="https://chooseataxi.in/taxis">Taxis</a></li>
+                              <li><a href="https://chooseataxi.in/gallery">Gallery</a></li>
+                              <li><a href="https://chooseataxi.in/blogs">Blogs</a></li>
+                              <li><a href="https://chooseataxi.in/contact-us">Contact Us</a></li>
+                           </ul>
+                        </div>
+                     </div>
+                  </div>
+                  <div class="col-md-2 col-6">
+                     <div class="widget widget_nav_menu footer-widget">
+                        <h3 class="widget_title">Our Services</h3>
+                        <div class="menu-all-pages-container">
+                           <ul class="menu">
+                                                              <li><a href="https://chooseataxi.in/service/city-rental">City Rental</a></li>
+                                                              <li><a href="https://chooseataxi.in/service/oneway-taxi">OneWay Taxi</a></li>
+                                                         </ul>
+                        </div>
+                     </div>
+                  </div>
+                  <div class="col-md-2 col-6">
+                     <div class="widget widget_nav_menu footer-widget">
+                        <h3 class="widget_title">Our Policy</h3>
+                        <div class="menu-all-pages-container">
+                           <ul class="menu">
+                               <li><a href="https://chooseataxi.in/terms-of-use">Terms of Use</a></li>
+                               <li><a href="https://chooseataxi.in/privacy-policy">Privacy Policy</a></li>
+                               <li><a href="https://chooseataxi.in/refund-policy">Refund Policy</a></li>
+                               <li><a href="https://chooseataxi.in/booking-policy">Booking Policy</a></li>
+                           </ul>
+                        </div>
+                     </div>
+                  </div>
+
+                  <div class="col-md-2 col-6">
+                     <div class="widget widget_nav_menu footer-widget">
+                        <h3 class="widget_title">Contact Us</h3>
+                        <div class="menu-all-pages-container footer-other-address">
+                            <span>Address:-</span>
+                            <p>40, Ashok Vihar Phase-3 Ext. Gurgaon-122001</p>
+                            <p>
+                              <a href="tel:8058602516">8058602516</a>
+                                                            <a href="tel:8619144832">8619144832</a>
+                                                          </p>
+                            <p><a href="mailto:info@chooseataxi.in">info@chooseataxi.in</a></p>
+                        </div>
+                     </div>
+                  </div>
+
+               </div>
+            </div>
+
+         </div>
+         <div class="copyright-wrap">
+            <div class="container">
+               <p class="copyright-text">© 2023 <a href="https://chooseataxi.in/">Choose A Taxi</a>. All Rights Reserved.</p>
+            </div>
+         </div>
+      </footer>
+      
+      <a href="#" class="scrollToTop scroll-btn">
+         <i class="far fa-arrow-up"></i>
+      </a>
+      
+      <a href="//api.whatsapp.com/send?phone=918058602516&amp;text" class="whatsapp-fixed" target="_blank">
+        <img src="https://chooseataxi.in/{{ asset('www') }}/img/whatsapp-icon.png" class="contact-whatsapp">
+      </a>
+
+    <a href="tel:8058602516" target="_blank" class="whatsapp-fixed-fixed">
+        <img src="https://chooseataxi.in/{{ asset('www') }}/img/call-icon.png" class="contact-call">
+    </a>
+      
+      <!--<script src="https://chooseataxi.in/{{ asset('www') }}/js/vendor/jquery-3.6.0.min.js"></script>-->
+      <script src="https://chooseataxi.in/{{ asset('www') }}/js/app.min.js"></script>
+      <script src="https://chooseataxi.in/{{ asset('www') }}/js/particles-config.js"></script>
+      <script src="https://chooseataxi.in/{{ asset('www') }}/js/jquery-ui.js"></script>
+      <script src="https://chooseataxi.in/{{ asset('www') }}/js/jquery.timepicker.min.js"></script>
+      <script  defer src="https://maps.googleapis.com/maps/api/js?libraries=places&language=en&key=AIzaSyACGDIRIIq0jOBQNxeTav7lvRc7s1G6G3Q"  type="text/javascript"></script>
+      <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
+      <ins class="adsbygoogle"
+         style="display:block"
+         data-ad-client="ca-pub-4041533629194916"
+         data-ad-slot="2215737180"
+         data-ad-format="auto"></ins>
+       <script>
+        (adsbygoogle = window.adsbygoogle || []).push({});
+       </script>
+      <script src="https://chooseataxi.in/{{ asset('www') }}/js/main.js"></script>
+      
+      <script>
+          $(function() {
+            $("#datepicker,#datepicker1,#datepicker2,#datepicker3,#datepicker4,#datepicker5").datepicker({
+                dateFormat: "dd-mm-yy",
+                minDate: 0
+            });
+          });
+          
+        // $(document).ready(function() {
+        //   $('#datepicker2').datepicker({
+        //     dateFormat: 'dd-mm-yy',
+        //     onSelect: function(dateText, inst) {
+        //       var startDate = new Date(dateText);
+        //       $('#datepicker3').datepicker('option', 'minDate', startDate);
+        //       $('#datepicker3').prop('disabled', false);
+        //     }
+        //   });
+          
+        //   $('#datepicker3').datepicker({
+        //     dateFormat: 'dd-mm-yy'
+        //   });
+        // });
+          
+        var dt = new Date();
+        
+        var time = dt.getHours() + ":" + dt.getMinutes();
+        var time2 = dt.getHours() + 2;
+        var minut2 = dt.getMinutes();
+        if(minut2>29) {
+            var current = time2 +':'+ '30';
+        } else {
+            var current = time2 +':'+ '00';
+        }
+        
+        $('input.timepicker').timepicker({
+            // minTime: current,
+            startTime: current,
+        });
+          
+      </script>
+
+   </body>
+</html>
+<script>
+    $('.show-modification-bar').click(function() {
+        $('.hidden_search_bar').slideToggle();
+    })
+</script>
